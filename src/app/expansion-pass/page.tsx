@@ -75,6 +75,11 @@ export default function ExpansionPassPage() {
             changed on release day — so the old &quot;no DLC announced&quot;
             note on the post-game page has been corrected to point here.
           </p>
+          <p>
+            If you searched for "Fire Emblem Fortune's Weave DLC" or
+            "Fortune's Weave DLC", that is this Expansion Pass — on this
+            title, DLC and the Expansion Pass are the same paid add-on.
+          </p>
         </section>
 
         <section className="space-y-4">
@@ -182,6 +187,86 @@ export default function ExpansionPassPage() {
           </p>
         </section>
 
+        {/* How to get the Wave 1 DLC weapons — sourced from Polygon's how-to (Oct 16, 2026) */}
+        <section className="space-y-4">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
+            How to get the Wave 1 DLC weapons
+          </h2>
+          <p>
+            Wave 1&apos;s headline addition is four{" "}
+            <strong>prototype weapons</strong> modeled after the Hero&apos;s
+            Relics from <em>Fire Emblem: Three Houses</em> — one for each of the
+            four Flame Lords. They are delivered through short in-game
+            subquests, not automatically. The steps below come from Polygon&apos;s
+            verified walkthrough; treat anything about later waves as still
+            to-be-confirmed by Nintendo.
+          </p>
+          <ol className="list-decimal space-y-2 pl-6 text-gray-700 dark:text-gray-300">
+            <li>
+              <span className="font-medium">Buy and download the pass.</span> A
+              game notification mentions a new subquest, but does not say where
+              or when.
+            </li>
+            <li>
+              <span className="font-medium">Check the Dagsion bulletin board.</span>{" "}
+              The subquest appears there once the board is unlocked (roughly
+              Chapter 4, though the exact point varies by character — e.g. Cai
+              reaches it sooner than Dietrich). A gold-orange parchment icon
+              marks new tasks.
+            </li>
+            <li>
+              <span className="font-medium">Accept and meet the contact.</span>{" "}
+              After taking the subquest, find the shady figure in the
+              city&apos;s streets, northeast of the market stalls and near where
+              the <a
+                href="/sidequests/"
+                className="text-[#d3b475] hover:underline"
+              >
+                Monster in the Night
+              </a>{" "}
+              beast was found. Talk to them to receive that Flame Lord&apos;s
+              weapon.
+            </li>
+            <li>
+              <span className="font-medium">Repeat for all four Flame Lords.</span>{" "}
+              Each lord (Dietrich, Leda, Theodora, Cai) has their own subquest,
+              so you must run all four to collect every weapon.
+            </li>
+            <li>
+              <span className="font-medium">If you already cleared Part 1:</span>{" "}
+              replay that Flame Lord&apos;s Chapter 12 to grab the Prototype
+              weapon, then finish the chapter so the change carries into Parts 2
+              and 3.
+            </li>
+          </ol>
+          <div className="mt-2 space-y-3 text-sm leading-relaxed text-gray-700 dark:text-gray-300">
+            <p>
+              <span className="font-medium">The four weapons:</span> Prototype I
+              (Sword, Dietrich), Prototype V (Axe, Leda), Prototype XI (Bow,
+              Theodora), Prototype VII (Spear, Cai). Any character can equip
+              them, not only the matching Flame Lord.
+            </p>
+            <p>
+              <span className="font-medium">Durability and upgrades:</span> the
+              prototypes have a much lower durability rating than standard
+              weapons, so they break after fewer combat-art uses and must be
+              repaired at a blacksmith (see our{" "}
+              <a href="/weapons/" className="text-[#d3b475] hover:underline">
+                weapons
+              </a>{" "}
+              coverage). All four can be upgraded to +2, which raises both
+              durability and strength; a fully upgraded Prototype beats a
+              similarly upgraded iron weapon.
+            </p>
+            <p className="text-zinc-600 dark:text-zinc-400">
+              Reported price: $34.99 standalone (KeenGamer, Oct 2026); the
+              bundle with the base game is listed around $104.99. Always confirm
+              the current price on Nintendo&apos;s official eShop, since regional
+              pricing varies.
+            </p>
+          </div>
+        </section>
+
         {/* Community analysis — embed-only, claims not restated as fact */}
         <section className="space-y-6 rounded-2xl border border-white/10 bg-[#1b2130]/70 p-6 shadow-xl backdrop-blur-sm sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
@@ -225,7 +310,7 @@ export default function ExpansionPassPage() {
           <div className="mx-auto max-w-3xl overflow-hidden rounded-xl">
             <YouTubeEmbed
               videoId="m2pyQkxonyU"
-              title="The Fortune's Weave DLC Pass is HERE! Analysis & Trailer Breakdown"
+              title="They Just Shadow Dropped the Fortune's Weave DLC! Let's Discuss."
             />
           </div>
           <div className="space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">

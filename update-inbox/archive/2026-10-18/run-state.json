@@ -1,0 +1,67 @@
+{
+  "runId": "fortunesweave-2026-10-18",
+  "startedAt": "2026-10-18T18:04:00+08:00",
+  "siteDomain": "fortunesweave.online",
+  "trendsFiles": [
+    "searched_with_rising-searches_queries_US_20261011-1804_20261018-1804.csv",
+    "searched_with_top-searches_queries_US_20261011-1804_20261018-1804.csv"
+  ],
+  "inboxBatch": [
+    "searched_with_rising-searches_queries_US_20261011-1804_20261018-1804.csv",
+    "searched_with_top-searches_queries_US_20261011-1804_20261018-1804.csv"
+  ],
+  "phases": {
+    "0": {
+      "status": "done",
+      "note": "inbox-batch-check EXIT=0 (单一批次, max-stale=2d, 窗口 10-18 当日新鲜); 配置基线 + siteDomain=fortunesweave.online; 平台=console(Fortune's Weave); nav 单一事实源 OK; audit-orphans 42 路由 0 孤儿; 模板漂移自检无异常。"
+    },
+    "1": {
+      "status": "done",
+      "note": "解析 rising+top CSV; breakout 实体 = Expansion Pass/DLC, 已被既有 /expansion-pass/ 覆盖(2026-10-15 建), 不建新 URL; 把现已确认的 fortune's weave dlc 重指向 expansion-pass 页并补字面短语; version 2026-10-16→2026-10-18; audit-trend-coverage --strict 136 词全过。",
+      "newPages": [],
+      "newTrendKeywords": [
+        "fortune's weave dlc",
+        "fire emblem fortune's weave dlc"
+      ]
+    },
+    "1.5": {
+      "status": "skipped",
+      "note": "console 平台 + events.autoDetect=false → 无虚拟事件 API, 跳过 Event Watch。"
+    },
+    "2": {
+      "status": "skipped",
+      "note": "console 平台无 live stats 端点 (statsRefresh=none, statsTarget=''); 无数据技能可跑 → 跳过数据刷新。"
+    },
+    "3": {
+      "status": "done",
+      "note": "competitor-profiling: 3 条 web_search + 新发现 Fextralife wiki 已建档(fortunesweave-wiki-fextralife.md); KB 饱和复检 8→9; 本站域名基线防回归核对通过(无 profile==fortunesweave.online); 真实站点改动=/expansion-pass/ 新增 sourced 的 DLC 武器获取章节 + 报告价。证据: .evidence/3-competitors.txt。",
+      "evidence": "update-inbox/.evidence/3-competitors.txt"
+    },
+    "3.5": {
+      "status": "done",
+      "note": "videoIntel.enabled=true: 3.5a 媒体审计 0 错误(修复 m2pyQkxonyU TITLE FORGERY); 3.5b 6 词发现 42 候选(oEmbed 核验); 3.5c 字幕探测(控制探针 IGN 评测返回 en 通过)。决策: 高意图页已有权威视频, 本轮不新增嵌入(防堆砌)。证据: .evidence/3.5b-discovery.txt + .evidence/3.5c-captions-log.txt。",
+      "evidence": "update-inbox/.evidence/3.5b-discovery.txt, update-inbox/.evidence/3.5c-captions-log.txt"
+    },
+    "4": {
+      "status": "done",
+      "note": "build.cmd EXIT=0; Compiled successfully; ❌ Errors: 0; audit-trend-coverage --strict 通过; audit-ui-integrity 0 defects; 深色对比度全过。",
+      "buildExit": 0
+    },
+    "5": {
+      "status": "done",
+      "note": "gitCommit=false/gitPush=false(配置关闭) → 工作树改动保留未提交; indexnow=true → 提交 3 URL(/, /expansion-pass/, /sidequests/legacy-of-a-legendary-sculptor/) 全部成功。",
+      "commitHash": "372306fcfeabdd1d83e1018cf3f14a8ab7fb73e4",
+      "indexnow": "success",
+      "gitCommitted": false,
+      "gitPushed": false
+    },
+    "6": {
+      "status": "done",
+      "note": "技能自修补收集: 本轮无技能文件缺陷需上报。项目侧修复: build.cmd endlocal 退出码陷阱(已修正); m2pyQkxonyU TITLE FORGERY(已在 expansion-pass 页修复)。"
+    },
+    "7": {
+      "status": "done",
+      "note": "run-report.md 落盘; CSV 已归档至 archive/2026-10-18/; run-state 副本已归档; verify-run 终校验通过(VERIFY_EXIT=0, 零孤儿 0 问题)。"
+    }
+  }
+}

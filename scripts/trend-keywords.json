@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-16",
+  "version": "2026-10-18",
   "_comment": "Generated from the two Google Trends exports in update-inbox (week 2026-09-23 to 2026-09-30). keywords are brand-plus-topic phrases that must appear in the target page body; pendingKeywords records demanded terms already published but not forced as phrases; rejectedKeywords records queries outside this site entity; decisionLog records the weekly tier call.",
   "keywords": [
     {
@@ -1070,6 +1070,22 @@
       "interest": 2,
       "growth": "Breakout",
       "asOf": "2026-10-16"
+    },
+    {
+      "query": "fortune's weave dlc",
+      "target": "src/app/expansion-pass/page.tsx",
+      "min": 1,
+      "interest": 5,
+      "growth": "500%",
+      "asOf": "2026-10-18"
+    },
+    {
+      "query": "fire emblem fortune's weave dlc",
+      "target": "src/app/expansion-pass/page.tsx",
+      "min": 1,
+      "interest": 3,
+      "growth": "400%",
+      "asOf": "2026-10-18"
     }
   ],
   "pendingKeywords": [
@@ -1335,10 +1351,10 @@
     },
     {
       "query": "fortune's weave dlc",
-      "target": "WATCH",
-      "action": "AMBIGUOUS (Breakout-ish, +20%, interest 1). No DLC / expansion announced for this title in source-checked data; /postgame already documents that there is no post-game campaign or traditional New Game Plus. A standalone DLC page would be a disclaimer/negative page, which the skill forbids. Watch for an official announcement before any content.",
-      "interest": 1,
-      "growth": "20%"
+      "target": "src/app/expansion-pass/page.tsx",
+      "action": "CONFIRMED-REAL (re-checked 2026-10-18: Nintendo official HK released the Expansion Pass / 擴充票 on 2026-10-15, so 'Fortune's Weave DLC' is real and == the Expansion Pass). Re-pointed to /expansion-pass/ and enforced as a keyword there; no separate /dlc/ page (would be a duplicate/negative page, forbidden by the skill). The page now contains the literal phrase 'Fortune's Weave DLC'.",
+      "interest": 5,
+      "growth": "500%"
     },
     {
       "query": "fortune's weave growth rates",

@@ -37,7 +37,7 @@ Three layers. A commercial guides wiki (Game8) and a media wiki (IGN) own the he
 
 ## Sites identified but not profiled yet
 
-rpgsite.net (walkthrough), polygon.com, thegamer.com, keengamer.com, siliconera.com, raiderking.com, readdork.com, neoseeker.com, ludo.guide, games.gg, questnotes.app (Traditional Chinese), fire-emblem-fw.site (Simplified Chinese), fireemblemfortunesweave.wiki and fortunesweave.wiki.fextralife.com.
+rpgsite.net (walkthrough), polygon.com, thegamer.com, keengamer.com, siliconera.com, raiderking.com, readdork.com, neoseeker.com, ludo.guide, games.gg, questnotes.app (Traditional Chinese), fire-emblem-fw.site (Simplified Chinese), fireemblemfortunesweave.wiki. (fortunesweave.wiki.fextralife.com was profiled 2026-10-18 as fortunesweave-wiki-fextralife.md.)
 
 ## Raw data
 
