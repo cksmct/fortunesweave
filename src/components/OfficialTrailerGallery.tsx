@@ -46,6 +46,12 @@ const TRAILERS: TrailerItem[] = [
     category: 'Commercial 1',
     description: 'Official broadcast spotlighting Theodora and Leda’s arcane weave powers.',
   },
+  {
+    videoId: 'j6eNaiftiWE',
+    title: 'Fire Emblem: Fortune’s Weave – Nintendo Direct 9.12.2025',
+    category: 'Nintendo Direct',
+    description: 'Earlier global reveal broadcast that introduced Fortune’s Weave to the world.',
+  },
 ];
 
 export default function OfficialTrailerGallery() {

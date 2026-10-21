@@ -350,6 +350,85 @@ export default function ExpansionPassPage() {
           </div>
         </section>
 
+        {/* Post-launch community reactions & hands-on — transcribed from English subtitles; creator analysis, not official Nintendo info */}
+        <section className="space-y-6 rounded-2xl border border-white/10 bg-[#1b2130]/70 p-6 shadow-xl backdrop-blur-sm sm:p-8">
+          <div className="border-b border-white/10 pb-4">
+            <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider text-[#d3b475] uppercase">
+              <span className="h-2 w-2 rounded-full bg-[#d3b475]" />
+              Post-launch &middot; community reactions
+            </span>
+            <h2 className="mt-1 text-xl font-bold text-white sm:text-2xl">
+              What creators are saying about the Expansion Pass
+            </h2>
+          </div>
+
+          <div className="space-y-3">
+            <div className="mx-auto max-w-3xl overflow-hidden rounded-xl">
+              <YouTubeEmbed videoId="1wfetfUZUPM" title="MASSIVE Fortune's Weave DLC Is Coming!" />
+            </div>
+            <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+              Mangs walks through each of the three waves (spoiler-free).{" "}
+              <strong>Creator analysis, not official Nintendo info.</strong>
+            </p>
+            <ul className="list-disc space-y-2 pl-6 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+              <li>Wave 1 (out now) adds four prototype weapons modeled after the Three Houses Heroes' Relics; he notes they start with low durability and no linked combat arts, reading them as endgame power-ups.</li>
+              <li>Wave 2 (2026 holiday) brings new outfits and three Dagda gods as playable units; he speculates this wave could also surprise-drop a harder difficulty mode as Three Houses' DLC did — unconfirmed.</li>
+              <li>Wave 3 (2027) adds four new stories for the rival characters; he floats a theory that some were cut from the base game, which is speculation, not confirmed.</li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <div className="mx-auto max-w-3xl overflow-hidden rounded-xl">
+              <YouTubeEmbed videoId="LFuW81irPTM" title="Fire Emblem: Fortune's Weave – NEW DLC EXPANSION PACK!" />
+            </div>
+            <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+              Jay Dunna breaks down the announcement.{" "}
+              <strong>Creator analysis, not official Nintendo info.</strong>
+            </p>
+            <ul className="list-disc space-y-2 pl-6 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+              <li>Confirms the three-wave shape: four prototype weapons available today with the pass, outfits plus new playable allies in the holiday wave, and 2027 story content with new classes.</li>
+              <li>Highlights that the four rival characters become playable in Wave 3, and hopes for new advanced classes (for example Dark Flier, Trickster, Pegasus Rider).</li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <div className="mx-auto max-w-3xl overflow-hidden rounded-xl">
+              <YouTubeEmbed videoId="M-aqpb0mmdU" title="I REACTED TO: Fire Emblem: Fortune's Weave DLC Expansion Pass Trailer" />
+            </div>
+            <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+              Faerghast's live reaction to the trailer dropping mid-stream.{" "}
+              <strong>Creator reaction, not official Nintendo info.</strong> He echoes the three-wave plan: Wave 1 today, holiday-season Wave 2, and 2027 story content.
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            <div className="mx-auto max-w-3xl overflow-hidden rounded-xl">
+              <YouTubeEmbed videoId="Tcs4nQPDbxo" title="Fire Emblem: Fortune's Weave Expansion Pass – Available now (Nintendo Switch 2)" />
+            </div>
+            <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+              Nintendo UK's regional "available now" spot, restating the three-part breakdown (four relic-prototype weapons today; outfits plus three Dagda gods as playable units in the holiday wave; four-warrior story content in 2027).
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            <div className="mx-auto max-w-3xl overflow-hidden rounded-xl">
+              <YouTubeEmbed videoId="_GFFnagT3SU" title="NEW Fodlan Weapons DLC - Fire Emblem Fortune's Weave" />
+            </div>
+            <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+              Faz Faz showcases the new DLC weapons (embedded without a transcript; no verified English subtitles were available).
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            <div className="mx-auto max-w-3xl overflow-hidden rounded-xl">
+              <YouTubeEmbed videoId="gMzIzvtmjBo" title="All DLC Weapons in Fire Emblem Fortune's Weave (Expansion Pass Showcase & Weapon Stats)" />
+            </div>
+            <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+              MrEOD's weapon-stats showcase (embedded without a transcript; no verified English subtitles were available).
+            </p>
+          </div>
+        </section>
+
         <NativeBannerAd />
 
         <section className="space-y-4">
@@ -359,11 +438,24 @@ export default function ExpansionPassPage() {
           <p>
             Nintendo confirmed the pass releases in three waves, and Wave 1
             (additional weapons and outfits) is available now. Waves 2 and 3 are
-            still ahead: per the announcement, later waves add the Dagda deities
-            as playable units and story content for the four rivals and the
-            sub-lords. The exact release dates and full contents of those later
-            waves are published by Nintendo on the official store page; this page
-            is updated as each wave lands.
+            still ahead; their windows and contents are now pinned down by
+            Nintendo’s official store page and corroborated by multiple outlets
+            (RPG Site, Nintendo Life, KeenGamer, The Escapist, games24.blog).
+          </p>
+          <ul className="list-disc space-y-2 pl-6 text-gray-700 dark:text-gray-300">
+            <li>
+              <span className="font-medium">Wave 1 — out now (October 15, 2026):</span>{" "} the four prototype weapons (one per Flame Lord) plus a new appearance-changing outfit for each hero.
+            </li>
+            <li>
+              <span className="font-medium">Wave 2 — Holiday 2026 (Winter 2026):</span>{" "} three Dagda deities join as playable companion units, plus additional special outfits.
+            </li>
+            <li>
+              <span className="font-medium">Wave 3 — 2027:</span>{" "} new stories centered on the four Flame Lords (the game’s four protagonists), with additional allies and new classes.
+            </li>
+          </ul>
+          <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+            The exact day-by-day dates for Waves 2 and 3 are set by Nintendo on
+            the official store page; this page is updated as each wave lands.
           </p>
         </section>
 

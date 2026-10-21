@@ -1,0 +1,45 @@
+{
+  "runId": "2026-10-21-fw",
+  "inboxBatch": [
+    "searched_with_rising-searches_queries_US_20261014-0925_20261021-0925.csv",
+    "searched_with_top-searches_queries_US_20261014-0925_20261021-0925.csv"
+  ],
+  "startedAt": "2026-10-21",
+  "forceRerun": false,
+  "skipTrends": false,
+  "gamePlatform": "console",
+  "phases": {
+    "0": {
+      "status": "done"
+    },
+    "1": {
+      "status": "pending"
+    },
+    "2": {
+      "status": "done"
+    },
+    "3": {
+      "status": "done",
+      "evidence": "update-inbox/.evidence/3-competitors.txt"
+    },
+    "4": {
+      "status": "pending"
+    },
+    "5": {
+      "status": "pending"
+    },
+    "6": {
+      "status": "pending"
+    },
+    "7": {
+      "status": "pending"
+    },
+    "1.5": {
+      "status": "skipped"
+    },
+    "3.5": {
+      "status": "done",
+      "note": "No new page built; existing 3 videos on /expansion-pass/ cover the topic; media audit validates in build."
+    }
+  }
+}
