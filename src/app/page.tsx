@@ -30,12 +30,12 @@ const FAQS = [
   {
     question: "Which version of the game is this written for?",
     answer:
-      "Version 1.0.1, the launch-day update released on September 17, 2026, together with the free collaboration-weapon update that shipped the same day. Patch-level changes are tracked on the updates page.",
+      "Version 1.0.1 is the newest build with a documented patch note: the launch-day update of September 17, 2026, which also carried the free collaboration-weapon update. The paid Expansion Pass that followed on October 15 is tracked on its own page, because wave content is not a patch entry.",
   },
   {
-    question: "How is data sourced when this game cannot be datamined?",
+    question: "How is the data on this site sourced?",
     answer:
-      "Every row lists its sources, an evidence tier and the date it was last checked. Rows that two independent sources agree on carry the Cross-checked tier; single-source rows carry Source-reported. Where guides disagree, both figures are printed with their own dates instead of being averaged.",
+      "Every row lists its sources, an evidence tier and the date it was last checked. Growth rates and class modifiers are read from the in-game status screen, where the game prints them; roster and quest data comes from published guides that are cross-checked against each other. Where two sources disagree, both figures are printed with their own dates instead of being averaged, and file-level claims stay on the datamine page rather than in the databases.",
   },
   {
     question: "What is the most commonly missed content?",
@@ -108,6 +108,12 @@ const DATABASES = [
     tag: "Tiers & Skills",
   },
   {
+    title: "Growth Rates",
+    href: "/growth-rates/",
+    desc: "Personal growth for 63 units and the modifier every class adds on top while you level.",
+    tag: "Stats",
+  },
+  {
     title: "Materials",
     href: "/materials/",
     desc: "Leaf ingredients, exploration gathering spots, quest deadlines and recipe requirements.",
@@ -116,7 +122,7 @@ const DATABASES = [
   {
     title: "Gifts",
     href: "/gifts/",
-    desc: "The complete catalog with like and dislike reactions across all four houses.",
+    desc: "The complete catalog with like and dislike reactions across all four routes.",
     tag: "Supports",
   },
   {
@@ -132,7 +138,7 @@ const DATABASES = [
     tag: "Missable",
   },
   {
-    title: "Pale Raven Activities",
+    title: "Pale Raven Bird Time",
     href: "/activities/",
     desc: "Free-time schedules, bird time intervals, minigame rewards and conversation choices.",
     tag: "Free-Time",
@@ -165,7 +171,7 @@ const TOOLS = [
   {
     name: "Gift Finder",
     href: "/tools/gift-finder/",
-    desc: "Filter best gifts by character to optimize support points per tea time.",
+    desc: "Filter the best gift per character to spend the inventory you already have.",
   },
   {
     name: "Recruitment Planner",
@@ -218,7 +224,7 @@ export default function HomePage() {
         actions={
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full max-w-lg">
             <Link href="#databases" className="btn-brass w-full">
-              Explore 9 Databases
+              Explore {DATABASES.length} Databases
             </Link>
             <Link href="/updates/" className="btn-tactical w-full">
               Patch Timeline (v{config.game.currentVersion})
@@ -252,7 +258,7 @@ export default function HomePage() {
                   Databases
                 </div>
                 <div className="text-sm font-extrabold text-[#f5f1eb] mt-0.5">
-                  9 Verified
+                  {DATABASES.length} Verified
                 </div>
               </div>
               <div className="tactical-card p-3 sm:p-3.5 border-l-2 border-l-[#10b981]">
@@ -373,8 +379,8 @@ export default function HomePage() {
               </h2>
             </div>
             <p className="text-xs text-[#bbc1cf] max-w-md">
-              Nine verified databases cover the systems easiest to lose track of. Each row carries
-              its own verification date and primary evidence tier.
+              {DATABASES.length} verified databases cover the systems easiest to lose track of. Each
+              row carries its own verification date and primary evidence tier.
             </p>
           </div>
 
@@ -469,9 +475,10 @@ export default function HomePage() {
               How Every Row is Sourced
             </h2>
             <p className="text-sm text-[#bbc1cf] mt-2 max-w-2xl">
-              Because Nintendo Switch 2 titles cannot be datamined at launch, this repository uses
-              strict tiered evidence standards. When guides disagree, both figures are printed side
-              by side with their own check dates instead of being averaged.
+              Most values in this game are printed on a screen rather than exported, so every row here
+              carries its own sources, a check date and one of four evidence tiers. When guides
+              disagree, both figures are printed side by side with their own dates instead of being
+              averaged.
             </p>
           </div>
 

@@ -170,6 +170,12 @@ export default function ClassesPage() {
           <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
             The recorded tiers
           </h2>
+          <p className="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+            A field that reads Not recorded means no source we checked has established that value. The
+            row stays visible on purpose: knowing a class exists with an unpublished modifier is more
+            useful than hiding the class, and it tells you which number is still worth measuring in
+            game.
+          </p>
           <div className="space-y-4">
             {tiers.map((tier) => (
               <article
@@ -432,7 +438,7 @@ There is no single answer to which are the Fire Emblem: Fortune&apos;s Weave bes
               <li>Unlock at Smyrnos&apos;s temple: upgrade 10 different weapons or combat arts at the temple reception; 20-cost upgrades are efficient.</li>
               <li>Short on upgrade materials (Magic Echo Shards)? Use Dagda with Dietrich&apos;s Answerer&apos;s Cry to generate them; a carriage to low-level regions also farms renown and materials (auto-battle at high level).</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game).</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 
@@ -465,7 +471,7 @@ There is no single answer to which are the Fire Emblem: Fortune&apos;s Weave bes
               <li>Kalla&apos;s Temple &rarr; Bow Knight. Credna&apos;s Temple &rarr; Great Knight. Jurah&apos;s Temple &rarr; Valkyrium (learn a spell first).</li>
               <li>Beyond master there is a divine tier; you can also challenge each god in a class battle for their special item.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game).</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 
@@ -497,7 +503,7 @@ There is no single answer to which are the Fire Emblem: Fortune&apos;s Weave bes
               <li>Master classes grant about 70+ total stats, with speed around +20.</li>
               <li>Some classes are gender-locked (girls only).</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game). Class names follow the creator&apos;s wording.</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; class names follow the creator&apos;s wording, and figures stay the creator&apos;s rather than checked values.</p>
           </div>
         </section>
 

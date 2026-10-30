@@ -81,7 +81,12 @@ export default function CrestsPage() {
           <p>{mechanics.trigger}</p>
           <p>{mechanics.stigma}</p>
           <p>
-            {mechanics.relics} {"Relics are named for all " + crests.length + " crests here, and not one of them has its effect recorded yet."}
+            {mechanics.relics} {"All " + crests.length + " crests have a relic named against them; the effect column is the empty one."}
+          </p>
+          <p>
+            Cells that read Not recorded mean no source we checked has published that value. They are
+            kept in place rather than blanked so the shape of what is missing stays visible: a crest with
+            a trigger rate and no relic effect is a different gap from a crest nobody has tested at all.
           </p>
         </section>
 

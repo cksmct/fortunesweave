@@ -69,13 +69,6 @@ export default function ExpansionPassPage() {
             this is the earliest major paid extension of the experience.
           </p>
           <p>
-            This page exists because the Expansion Pass became the single
-            highest-rising search term for the game in mid-October 2026. Where
-            this site previously recorded no announced add-on content, that
-            changed on release day — so the old &quot;no DLC announced&quot;
-            note on the post-game page has been corrected to point here.
-          </p>
-          <p>
             If you searched for "Fire Emblem Fortune's Weave DLC" or
             "Fortune's Weave DLC", that is this Expansion Pass — on this
             title, DLC and the Expansion Pass are the same paid add-on.
@@ -161,8 +154,8 @@ export default function ExpansionPassPage() {
               hero (allies can wear the new attire too).
             </li>
             <li>
-              <span className="font-medium">New units:</span> the gods who once
-              ruled Dagda join the army (see our{" "}
+              <span className="font-medium">Wave 2 — new units:</span> the gods who
+              once ruled Dagda join the army (see our{" "}
               <a
                 href="/deities/"
                 className="text-[#d3b475] hover:underline"
@@ -172,8 +165,9 @@ export default function ExpansionPassPage() {
               coverage).
             </li>
             <li>
-              <span className="font-medium">New story:</span> additional content
-              following the four rivals contending for victory in the Heroic Games.
+              <span className="font-medium">Wave 3 — new story:</span> additional
+              content following the four rivals contending for victory in the Heroic
+              Games.
             </li>
             <li>
               <span className="font-medium">Availability:</span> sold on the

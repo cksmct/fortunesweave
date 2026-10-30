@@ -422,7 +422,7 @@ Fire Emblem: Fortune&apos;s Weave supports run on two different gates rather tha
               <li>Paired units that share support dialogue unlock chain bonuses — mutually exclusive buffs shared between the pair.</li>
               <li>The combat forecast interface hides these, so players from other Fire Emblem titles often miss them.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game).</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 

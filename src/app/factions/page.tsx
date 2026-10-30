@@ -30,7 +30,7 @@ const FAQS = [
   {
     question: "How many factions are in Fortune\u0027s Weave?",
     answer:
-      "The roster checked records " + (routeArmies.length + clans.length) + " playable groupings (the route armies plus the Promised One\u0027s Army party and six unaffiliated clans) and " + factionArmies.length + " further named armies that carry characters who are not on the playable roster.",
+      "The roster checked records " + (routeArmies.length + clans.length) + " playable groupings (the route armies, the Promised One\u0027s Army party, and the " + clans.length + " unaffiliated clan groupings listed below) and " + factionArmies.length + " further named armies that carry characters who are not on the playable roster.",
   },
   {
     question: "What is an Obelisk army?",
@@ -45,7 +45,7 @@ const FAQS = [
   {
     question: "Are the unaffiliated clans available on every route?",
     answer:
-      "Yes. The four Heroic Games clans compete independently of the path you choose, which is why they are the reliable way to fill a roster gap regardless of which Flame Lord you picked.",
+      "Yes. The unaffiliated clans compete independently of the path you choose, which is why they are the reliable way to fill a roster gap regardless of which Flame Lord you picked.",
   },
 ];
 
@@ -70,7 +70,7 @@ export default function FactionsPage() {
       />
       <PageHeader
         title="Factions and Armies"
-        description="Four Obelisk armies, six unaffiliated clans and the named armies that carry everyone else, with counts taken from the roster rather than from assumptions."
+        description="Four Obelisk armies, the unaffiliated clans and the named armies that carry everyone else, with counts taken from the roster rather than from assumptions."
         path="/factions/"
       />
       <main className="container-site space-y-12 pb-16">

@@ -255,7 +255,7 @@ export default function TalentsPage() {
               <li>Class bonuses add to weapon and movement exp and are shown on the class-change screen.</li>
               <li>Mounted and flying units earn infantry exp while unmounted or in dungeons; the full lowest-to-top rank needs a fixed point total.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game).</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 

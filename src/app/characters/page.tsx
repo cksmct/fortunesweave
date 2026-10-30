@@ -47,7 +47,7 @@ const FAQS = [
 export const metadata: Metadata = generateSEOMetadata({
   title: "Characters and Recruitment",
   description:
-    "Every Fire Emblem: Fortune\u0027s Weave recruit, the route armies, the four Heroic Games clans, and the Bond and Renown requirements per route.",
+    "Every Fire Emblem: Fortune\u0027s Weave recruit, the route armies, the Heroic Games clans, and the Bond and Renown requirements per route.",
   path: "/characters/",
 });
 
@@ -62,7 +62,7 @@ export default function CharactersPage() {
       <JsonLd data={[breadcrumb, generateFAQSchema(FAQS)]} />
       <PageHeader
         title="Characters and Recruitment"
-        description="Route armies, four unaffiliated clans, and the Bond, Renown and negotiation requirements that decide who joins you on which path."
+        description="Route armies, the unaffiliated clans, and the Bond, Renown and negotiation requirements that decide who joins you on which path."
         path="/characters/"
       />
       <main className="container-site space-y-12 pb-16">
@@ -213,7 +213,7 @@ export default function CharactersPage() {
 
         <section className="space-y-4">
           <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
-            The four unaffiliated clans
+            The unaffiliated clans
           </h2>
           <p>
             These units compete in the Heroic Games and afterwards can be recruited by any Flame Lord,
@@ -467,7 +467,7 @@ The Fire Emblem: Fortune&apos;s Weave characters on this page are grouped by the
               <li>The four lords are compared on where their stats cluster (one balanced, one speed-focused, one magic-leaning, and so on).</li>
               <li>Route choice and class change matter more than the headline tier for most recruits.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game).</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 

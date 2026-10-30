@@ -178,13 +178,20 @@ export default function MapPage() {
                 <h3 className="font-semibold text-gray-900 dark:text-gray-100">
                   {"Renown " + group.value}
                   <span className="ml-2 text-sm font-normal text-gray-600 dark:text-gray-400">
-                    {group.entries.length} dungeons
+                    {group.entries.length} {group.entries.length === 1 ? "dungeon" : "dungeons"}
                   </span>
                 </h3>
                 <ul className="mt-2 space-y-1 text-sm text-gray-700 dark:text-gray-300">
                   {group.entries.map((entry) => (
                     <li key={entry.id}>
-                      {entry.name + " - " + entry.region + " - level " + entry.level + " - " + entry.treasureCount + " recorded treasures"}
+                      {entry.name +
+                        " - " +
+                        entry.region +
+                        " - level " +
+                        entry.level +
+                        " - " +
+                        entry.treasureCount +
+                        (entry.treasureCount === 1 ? " recorded treasure" : " recorded treasures")}
                     </li>
                   ))}
                 </ul>

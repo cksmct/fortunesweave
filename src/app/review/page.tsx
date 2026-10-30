@@ -311,7 +311,7 @@ export default function ReviewPage() {
               <li>A more open hub with a limited number of &quot;turns&quot; spent between story battles, plus a distinct world-map exploration mode.</li>
               <li>Real-time dungeons and clash battles are deliberately simple supplements to the tactical combat, not a replacement.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game).</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 

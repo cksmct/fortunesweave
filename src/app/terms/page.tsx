@@ -25,7 +25,7 @@ export default function TermsPage() {
       <JsonLd data={breadcrumb} />
       <PageHeader
         title="Terms of Use"
-        description="Plain terms for a plain reference site: what this project is, what you may do with it, and how to read data that is measured by players rather than read from game files."
+        description="Plain terms for a plain reference site: what this project is, what you may do with it, and how to read a row whose sources and check date are printed beside it."
         path="/terms/"
       />
       <main className="container-site space-y-12 pb-16">
@@ -69,12 +69,13 @@ export default function TermsPage() {
             Accuracy and how to read the data
           </h2>
           <p>
-            Values on this site are established by observation and cross-checking, because the game
-            cannot be datamined. Each row carries its sources, an evidence tier and a check date, and
-            rows in conflict are printed with both figures. No warranty is given that any figure matches
-            the copy of the game you are playing, particularly after a patch, and figures labelled
-            Source-reported or Community-reported rest on thinner evidence than figures labelled
-            Cross-checked.
+            Values on this site are established by observation and cross-checking. Most of them are
+            printed on an in-game screen rather than exported, and the ones that are not are taken from
+            published guides that are checked against each other. Each row carries its sources, an
+            evidence tier and a check date, and rows in conflict are printed with both figures. No
+            warranty is given that any figure matches the copy of the game you are playing, particularly
+            after a patch, and figures labelled Source-reported or Community-reported rest on thinner
+            evidence than figures labelled Cross-checked.
           </p>
           <p>
             Practically: check the tier and the date before acting on a number, and treat anything

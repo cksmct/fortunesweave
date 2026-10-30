@@ -72,7 +72,7 @@ export default function GiftFinderPage() {
           </div>
           <p className="text-sm text-gray-700 dark:text-gray-300">
             {matchedGroups.length} of {groups.length} gift categories and {matchedCharacters.length} of{" "}
-            {preferences.length} characters match.
+            {preferences.length} characters with recorded reactions match.
           </p>
         </section>
 

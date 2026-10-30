@@ -7764,7 +7764,7 @@
       "id": "sofia-b1",
       "slug": "sofia-bird-time-1",
       "character": "Sofia",
-      "prompt": "Be careful to to get too near me when I'm really hungry. You do look delicious, I'm sorry to say.",
+      "prompt": "Be careful not to get too near me when I'm really hungry. You do look delicious, I'm sorry to say.",
       "reaction": "Gaze intently",
       "reactionTier": "usually",
       "sources": [

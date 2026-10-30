@@ -123,9 +123,9 @@ export default function ClassPlannerPage() {
               <span className="text-xs font-mono font-bold text-[#d3b475] uppercase tracking-wider">
                 01 &middot; Advanced Benchmarks
               </span>
-              <h3 className="text-sm font-semibold text-white">Dreadnought &amp; Shidto</h3>
+              <h3 className="text-sm font-semibold text-white">Dreadnought &amp; Shido</h3>
               <p className="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                Dreadnought boasts +30% Defense growth and <em>Strike Last Defense +5</em>. Combined with <em>Armored Move</em> (+1 to +2 move points), heavy armor mobility penalties are negated. Shidto offers <em>Ever Vigilant</em>, regenerating HP on critical strikes.
+                Dreadnought boasts +30% Defense growth and <em>Strike Last Defense +5</em>. Combined with <em>Armored Move</em> (+1 to +2 move points), heavy armor mobility penalties are negated. Shido offers <em>Ever Vigilant</em>, regenerating HP on critical strikes.
               </p>
             </div>
             <div className="rounded-xl border border-white/5 bg-black/40 p-4 space-y-2">

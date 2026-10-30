@@ -115,7 +115,7 @@ export default function GrowthRatesPage() {
     { name: "Growth Rates", item: "/growth-rates/" },
   ]);
 
-  const totalCharacters = characters.length;
+  const totalCharacters = characters.filter((unit) => !unit.id.startsWith("mu-")).length;
   const totalClasses = classes.length;
 
   return (

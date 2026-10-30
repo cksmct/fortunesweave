@@ -364,7 +364,7 @@ export default function SystemsPage() {
               <li>Enter part three, then replay part two on a second character so the skipped save adds the extra stats.</li>
               <li>The boost layers on top of existing stats and never reduces a stat that was already higher; karmic shards are saved for the item shop.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game).</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 

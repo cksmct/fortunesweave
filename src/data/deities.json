@@ -1,14 +1,14 @@
 {
   "_comment": "The twelve named deities of Dagda: 12 rows, six of which share a name with a blessing sold at the Shrine of Causality. The source lists names and roles only, so every field it does not cover is left empty rather than filled in.",
   "_mechanics": {
-    "what": "Dagda names twelve deities. Six of them appear again in the shop list at the Shrine of Causality as blessings whose discounts can be bought with Karma Shards.",
+    "what": "Six of the twelve reappear as blessings in the Shrine of Causality shop, where their discounts are bought with Karma Shards. That shop is the only place the pantheon turns into a purchase, which is why the deities and the boons pages cross-reference each other.",
     "antagonist": "Balor, the god of the underworld, is the central antagonist of the game rather than a background figure.",
-    "naming": "The continent, the pantheon and the imperial capital of Dagsion all take their names from this group, which is why the same handful of words turns up across place names and blessings alike.",
-    "overlap": "Aurora is both a deity here and the name of a blessing. Cai~s mother is also recorded as Aurora, an Aubin bearer, and no source states whether the three are meant to be read together."
+    "naming": "In practice the same word changes meaning with context: on the map it is a place named after a god, and in a shop list it is the god itself. Reading a shrine name as a deity is usually the intended reading, not a coincidence.",
+    "overlap": "Aurora is both a deity here and the name of a blessing. Cai's mother is also recorded as Aurora, an Aubin bearer, and no source states whether the three are meant to be read together."
   },
   "_openGaps": [
     "No domains for six of the twelve: only Sothis, Fortuna, Mars, Kalla and Balor carry a role.",
-    "No mythology: no source checked records a story, a relationship or an act for any of them beyond Aurora~s parentage.",
+    "No mythology: no source checked records a story, a relationship or an act for any of them beyond Aurora's parentage.",
     "No worship detail: which god is venerated where, and how that affects play, is not recorded.",
     "No acknowledgement split: the unacknowledged-god stigma attached to Blaiddyd bearers is recorded for crests, but not which gods count as unacknowledged."
   ],

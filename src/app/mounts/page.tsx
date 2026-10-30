@@ -72,15 +72,22 @@ export default function MountsPage() {
             {"Animal mounts are Cai\u0027s mechanic: tiles marked with an animal appear on the world map, you place a food item to lure one, and a capture gauge fills while you get on with Dagsion. Returning to choose Capture either sends the animal to the stable in Lowtown or hands you that animal\u0027s manure, which is fertiliser rather than a consolation prize."}
           </p>
           <p>
-            {"A mount is not equipment you equip and forget. It has a Bond Level with the unit caring for it, and only a unit in a matching mounted class gets the abilities: an Ornius pairs with an Ornius Rider, and no amount of bonding changes that. The stable runs to a hard capacity, recorded in the table above rather than repeated here, and extras can be released. Players also report that captures refresh daily while the rest of the world map runs weekly."}
+            {"A mount is not equipment you equip and forget. It has a Bond Level with the unit caring for it, and only a unit in a matching mounted class gets the abilities: an Ornius pairs with an Ornius Rider, and no amount of bonding changes that. The stable runs to a hard capacity, recorded in the stable reference further down this page rather than repeated here, and extras can be released. Players also report that captures refresh daily while the rest of the world map runs weekly."}
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
+              <thead>
+                <tr className="border-b border-gray-300 text-left dark:border-gray-700">
+                  <th className="py-2 pr-4">Step</th>
+                  <th className="py-2 pr-4">How it works</th>
+                  <th className="py-2">Source</th>
+                </tr>
+              </thead>
               <tbody>
                 {mechanics.map((entry) => (
                   <tr key={entry.key} className="border-b border-gray-200 dark:border-gray-800">
                     <td className="py-2 pr-4 font-medium text-gray-900 dark:text-gray-100">
-                      {entry.key}
+                      {entry.key.charAt(0).toUpperCase() + entry.key.slice(1).replace(/[-_]/g, " ")}
                     </td>
                     <td className="py-2 pr-4 text-gray-700 dark:text-gray-300">{entry.value}</td>
                     <td className="py-2 text-xs text-gray-600 dark:text-gray-400">
@@ -114,6 +121,11 @@ export default function MountsPage() {
           </h2>
           <p>
             {"Figures below are Bond 5 values. A dash of doubt belongs on all of them: they come from one forum thread, and where the source itself calls a number unresolved that is stated in the row."}
+          </p>
+          <p className="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+            A cell that reads Not recorded means that field was never posted in the source. The mount
+            still appears, because knowing a species exists and what its Bond line looks like is useful
+            even when one of its four fields is missing.
           </p>
           {breeds.map((breed) => (
             <article key={breed} className="rounded-lg border border-gray-200 p-5 dark:border-gray-800">

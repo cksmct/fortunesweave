@@ -312,7 +312,7 @@ export default function DeitiesPage() {
               <li>The creator skips Three Houses&apos; branching story events and covers only shared lore and worldbuilding, while warning of heavy spoilers for Three Houses and Three Hopes.</li>
               <li>The Dagda and Brigid material is scattered across those games and is collected here as background for the new title.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the video&apos;s English captions; community-reported, not verified in-game.</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 
@@ -338,7 +338,7 @@ export default function DeitiesPage() {
               <li>It traces the political and military tensions between the two that shaped the present state of affairs.</li>
               <li>Dagda is framed as the nation Fodlan fought against — the heritage behind the gods the new game leans on.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the video&apos;s English captions; community-reported, not verified in-game.</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
       </main>

@@ -46,13 +46,13 @@ export default function ContactPage() {
               {config.seo.email}
             </a>
             . Everything that arrives is read by {config.author.maintainer}, who maintains the site.
-            There is no contact form, no account system and no newsletter; the inbox is the whole
-            contact surface, which keeps the site free of the tracking that forms usually require.
+            There is no contact form, no account system and no newsletter, so there is nothing to sign
+            up for and no form fields to fill in — the inbox is the whole contact surface.
           </p>
           <p>
-            Corrections are the most valuable thing you can send. This site publishes figures that no one
-            can read out of the game files, which means a player who has just measured something in-game
-            is genuinely a better source than a second article repeating an older article.
+            Corrections are the most valuable thing you can send. Most of what this site publishes is
+            measured on an in-game screen, which means a player who has just read that screen is
+            genuinely a better source than a second article repeating an older article.
           </p>
         </section>
 

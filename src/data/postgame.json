@@ -4,7 +4,7 @@
     "postgame": "There is no separate post-game campaign. Finishing the story returns you to the moment before the final battle and leaves the whole game open to replay.",
     "newGamePlus": "There is no traditional New Game Plus either. The replay route is Descend Again on the title screen, which restarts at a higher difficulty and replays the prologue.",
     "carryOver": "Once at least one Part I route is complete, these carry into a replay: map exploration, unlocked classes, Boons of Salvation, and sidequest progress.",
-    "merge": "Merge Causality sits at the Shrine of Causality and combines multiple Part 1 versions of the same unit, trained on different lords~ routes, into a single flexible Part 3 unit.",
+    "merge": "Merge Causality sits at the Shrine of Causality and combines multiple Part 1 versions of the same unit, trained on different lords' routes, into a single flexible Part 3 unit.",
     "mergeRules": "All Abilities and Combat Arts from the merged versions are inherited, and the higher stat wins wherever the versions disagree. The payoff is a Part 3 unit with a wider choice of classes, abilities and Combat Arts.",
     "mergeTiming": "Karma Shards feed two systems and Merge Causality is the second one, available from Part III and used on characters you have already recruited."
   },

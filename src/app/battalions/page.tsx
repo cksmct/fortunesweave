@@ -55,7 +55,7 @@ export default function BattalionsPage() {
       />
       <PageHeader
         title="Gambits and Battalions"
-        description="Theodora\u0027s route talent from end to end: recruiting, who may carry one, why the command vanishes, and what Renown buys."
+        description="Theodora&apos;s route talent from end to end: recruiting, who may carry one, why the command vanishes, and what Renown buys."
         path="/battalions/"
       />
       <main className="container-site space-y-12 pb-16">

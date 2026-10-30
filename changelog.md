@@ -74,3 +74,37 @@
 
 **未采用**：`lXtdkk5BeGg`（与已嵌职业视频重叠）、`IgYB7ou-E2w`（隐藏剧情非文件级内容，避免稀释 datamine 主题）、`RhCRbHYZt9E`（标题含 [Fire Emblem Heroes]，属另一游戏）、`1wfetfUZUPM` / `8kTTjIOKRr4` / `_yDRqg5qo5M` / `tZuC4wKF9qg`（已分别嵌在 expansion-pass / talents / classes / characters，不跨页重复）。漫画类视频不存在 → `/manga/` 不嵌入。
 
+---
+
+## 2026-10-30（第三段）— 全站用户视角审读与修复（47 页逐页）
+
+**方法**：从 `out/` 抽取 47 个路由的正文做全站扫描（跨页重复句、页内重复句、占位/过期措辞、单复数、计数与数据一致性、乱码），再回源码逐条修。以下为发现并已修的问题。
+
+| 类别 | 问题 | 修复 |
+|---|---|---|
+| 乱码 | 10 个文件共 105 处 `~s` 撇号损坏（`Hero~s Relic`、`lord~s routes`、deeds 来源标签 84 处 `Fortune~s Weave`）直接显示给用户 | 批量还原为 `'s`，仅保留 `~100 hours` / `~Lv 45` 这类合法约数 |
+| 乱码 | `/battalions`、`/gameplay` 的 JSX 属性里写了 `\u0027`，JSX 属性不做转义 → 页面显示 "Theodora\u0027s" | 改为 `&apos;` / `&amp;` |
+| 过期断言 | 首页 FAQ + 信任段落、`/terms`、`/updates`、`/contact` 共 6 处仍称"本作无法被 datamine" | 改为"数值在游戏内屏幕上读出、跨来源核对；文件级内容归入 /datamine/ 且标报道级" |
+| 术语错误 | 首页 Gifts 卡："across all four houses"（Three Houses 术语） | 改为 "four routes" |
+| 计数矛盾 | `/factions` 说"six unaffiliated clans"，同页 FAQ 又说"four Heroic Games clans"，`/characters` 说"four unaffiliated clans" | 全部去掉硬编码数字，改为数据驱动 + "unaffiliated clan groupings" |
+| 计数矛盾 | `/growth-rates` 标题动态渲染 64（行数）而 FAQ 写 63（单位数）；JSON 注释说 60 个职业 | 页面改用去重后的 63 units；注释修正为 64 行 / 63 单位 / 59 职业 |
+| 首页过期 | "9 Databases" / "Nine verified databases" 不含新成长率库 | 新增 Growth Rates 库卡，三处计数改为 `DATABASES.length`（现为 10） |
+| 语法 | `/weapons`："The spell list is 14 entries" | 改为 "runs to 14 entries" |
+| 语法 | `/weapons` 描述："The weapon and spell table checked lists…" | 一并改写 |
+| 单复数 | `/map`："1 dungeons"、"1 recorded treasures" | 改为条件单复数 |
+| 表格缺陷 | `/mounts` 机制表无表头、渲染原始小写键名（`availability`/`unlock`）与原始 sourceNote | 加 Step / How it works / Source 表头，键名首字母大写 |
+| 错向引用 | `/mounts`："recorded in the table above"（表在下方） | 改为 "in the stable reference further down this page" |
+| 自指文案 | `/expansion-pass` 一段在讲"本页为何存在、旧文案已修正"（内部变更记录） | 整段删除 |
+| 波次歧义 | `/expansion-pass` "Confirmed contents" 列表里 Wave 2/3 条目未标波次 | 补 "Wave 2 — new units" / "Wave 3 — new story" |
+| 免责声明自相矛盾 | 8 个页面的视频注释写"auto-generated captions (community-reported; not verified in-game)"，紧邻"Verified English Captions"徽章 | 统一为"Summarised from the creator's auto-generated English captions and reworded; treat names and figures as the creator's wording" |
+| 重复句 | `/talents` 引言与 `_mechanics.scope` 重复同一句"route talents only work on own path" | scope 改写为"每条路线的空闲经济不同，攻略不可移植" |
+| 重复句 | `/deities` 大陆/万神殿/首都命名一句出现两次 | `what` 与 `naming` 改为各讲新信息（商店转化、词义随语境变化） |
+| 重复句 | `/crests` 同一段落里"relic 效果未记录"说两遍 | 合并为一句 |
+| 未解释的空值 | `/classes`（26 处）、`/crests`（30 处）、`/mounts`（24 处）满屏 "Not recorded" 无说明 | 各加一段图例：该值无来源报道、行保留是为了显示缺什么 |
+| 工具文案 | `/tools/gift-finder` "32 of 32 characters match" 会被读成全站只有 32 名角色 | 改为 "32 of 32 characters with recorded reactions" |
+| 拼写 | `/tools/class-planner` "Shidto"（应为 Shido，与职业表不一致） | 修正 2 处 |
+| 术语 | 首页工具卡 "support points per tea time"（Three Houses 的茶会机制，本作无据） | 改为 "spend the inventory you already have" |
+
+**未改但记录**：`/boons` 的六祝福卡片与其下方总表重复显示 tier 数值（判断为便捷冗余，保留）；`/tools/bird-time` 默认只显示 60/475 条提示，但页面已提示"输入几个词即可缩小"，属设计取舍；首页与 `/gameplay` 各有一句关于 62 章的相同表述（摘要页与详情页的正常复用）。
+
+

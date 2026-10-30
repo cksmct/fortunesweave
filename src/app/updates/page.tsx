@@ -130,10 +130,10 @@ export default function UpdatesPage() {
           <p>
             Balance patches for this series tend to touch weapon might and hit values, class growth
             modifiers, skill costs and enemy composition in specific chapters. Content updates tend to
-            add weapons, items or cosmetic options rather than whole new chapters. Because this game
-            cannot be datamined, none of those values can be read out of the game files: they are
-            established by playing, by comparing before-and-after captures, and by cross-checking
-            several independent reports made on the same day.
+            add weapons, items or cosmetic options rather than whole new chapters. Most of those numbers
+            live in a menu rather than a changelog, so a patch is measured by playing: reading the same
+            screen before and after, comparing captures, and cross-checking several independent reports
+            made on the same day.
           </p>
           <p>
             That has a practical consequence for anyone reading this page. A value whose check date

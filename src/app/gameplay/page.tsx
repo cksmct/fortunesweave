@@ -55,7 +55,7 @@ export default function GameplayPage() {
         ]}
       />
       <PageHeader
-        title="Fortune\u0027s Weave Gameplay & Combat"
+        title="Fortune&apos;s Weave Gameplay &amp; Combat"
         description="A field guide to how the game actually plays: the Free Time and Main Battle loop, the two battle systems, Blaze Arts, class certification and the choices that matter on a first run."
         path="/gameplay/"
       />

@@ -1,14 +1,14 @@
 {
-  "_comment": "The four route talents, one per Flame Lord, each exclusive to that lord~s own path. No talent for any other character is recorded by any source checked, which is why this table has exactly four rows.",
+  "_comment": "The four route talents, one per Flame Lord, each exclusive to that lord's own path. No talent for any other character is recorded by any source checked, which is why this table has exactly four rows.",
   "_mechanics": {
-    "scope": "Route talents are world map abilities that only work on the Flame Lord~s own path, which is part of why the four Part I routes play differently.",
-    "exclusivity": "A talent cannot be borrowed by another lord: Cai cannot farm on Dietrich~s route and Theodora cannot recruit battalions on Leda~s.",
+    "scope": "The lock is not cosmetic: each route's free-time economy is built around its own talent, so advice written for Cai's farming route does not transfer to Leda's tavern route. Read the four rows as four different economies rather than four versions of one ability.",
+    "exclusivity": "A talent cannot be borrowed by another lord: Cai cannot farm on Dietrich's route and Theodora cannot recruit battalions on Leda's.",
     "crossLinks": "Each talent feeds systems covered elsewhere on this site, so these rows connect to the battalions, farming, mounts and activities pages."
   },
   "_openGaps": [
-    "No talents for anyone but the four Flame Lords: no other character~s talent is recorded by any source checked.",
+    "No talents for anyone but the four Flame Lords: no other character's talent is recorded by any source checked.",
     "No Spellsong detail: the upgrade is named and never quantified.",
-    "No mount or crop list: Cai~s two mechanics each lack a data table in every source checked."
+    "No mount or crop list: Cai's two mechanics each lack a data table in every source checked."
   ],
   "talents": [
     {

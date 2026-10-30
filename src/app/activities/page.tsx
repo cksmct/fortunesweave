@@ -422,7 +422,7 @@ Fire Emblem: Fortune&apos;s Weave Bird Time runs once per game week and refreshe
               <li>The arena offers four rotating training sets each week that raise different skills.</li>
               <li>The loop pays off more the more consistently you run the weekly update.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game).</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 

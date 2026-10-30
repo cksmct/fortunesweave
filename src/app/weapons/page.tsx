@@ -170,7 +170,7 @@ export default function WeaponsPage() {
             The spell list, school by school
           </h2>
           <p>
-            {"The Fire Emblem: Fortune's Weave spell list is " + spells.length + " entries, and every one of them sits in the table above with its school attached rather than being buried inside a class page. Black magic is the largest school, white magic follows it, and dark magic is the smallest of the three by a wide margin."}
+            {"The Fire Emblem: Fortune's Weave spell list runs to " + spells.length + " entries, and every one of them sits in the table above with its school attached rather than being buried inside a class page. Black magic is the largest school, white magic follows it, and dark magic is the smallest of the three by a wide margin."}
           </p>
           <ul className="space-y-2 text-gray-700 dark:text-gray-300">
             {spellSchools.map((school) => (
@@ -409,7 +409,7 @@ export default function WeaponsPage() {
               <li>The Cleansing Blade ignores the undead boon, making it a top-tier pick against those foes.</li>
               <li>Specialist weapons (anti-cavalry, anti-armor) are rated by how common those enemy types are, not by raw damage.</li>
             </ul>
-            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Drawn from the video&apos;s auto-generated English captions (community-reported; not verified in-game).</p>
+            <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
         </section>
 
