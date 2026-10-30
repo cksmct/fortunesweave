@@ -60,10 +60,21 @@ export default function AboutPage() {
             that make those lists usable while you are playing.
           </p>
           <p>
-            The site is built around one constraint. This game cannot be datamined, so no value on it can
-            be read out of the game files. Everything published here is established by observation,
-            capture comparison and cross-checking independent reports. That makes provenance the whole
-            product: a number without a source behind it is worth less than no number at all.
+            The site is built around one constraint: provenance. Most of what matters in this game is
+            printed on screen rather than exported, so values are established by reading in-game
+            screens, comparing captures and cross-checking independent reports. Growth rates are a
+            good example, since the detailed status screen shows them directly once the stat display
+            is toggled. A number without a source behind it is worth less than no number at all.
+          </p>
+          <p>
+            File-level work on the Switch 2 build became a factor in late October 2026, when a
+            community datamine surfaced unused roster names and DLC lord assets. Those findings are
+            reported on the{" "}
+            <Link href="/datamine/" className="underline">
+              datamine page
+            </Link>{" "}
+            and labelled as reported rather than confirmed; they are kept out of the databases here,
+            which only carry units and values the game itself exposes.
           </p>
         </section>
 
@@ -73,9 +84,10 @@ export default function AboutPage() {
           </h2>
           <p>
             The site is maintained by {config.author.maintainer} under the {config.author.name} imprint.
-            It is run as a reference project rather than a media outlet: there is no advertising at
-            present, no sponsored content, and no affiliate placement inside database rows. Editorial
-            decisions are limited to source tiering, conflict disclosure and check dates.
+            It is run as a reference project rather than a media outlet: no sponsored content, no
+            affiliate placement inside database rows, and display advertising only in the gaps between
+            sections where it cannot interrupt a table or a step list. Editorial decisions are limited
+            to source tiering, conflict disclosure and check dates.
           </p>
           <p>
             It is an unofficial fan project. It is not affiliated with, endorsed by or sponsored by
@@ -126,6 +138,44 @@ export default function AboutPage() {
             Community posts are treated as leads only. A claim that appears solely on a forum or a chat
             server is recorded as Community-reported, then chased against a second source before it can
             be presented as established.
+          </p>
+        </section>
+
+        <section className="space-y-4">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
+            Is Fortune&apos;s Weave a sequel to Three Houses?
+          </h2>
+          <p>
+            The developers answered this directly in Nintendo&apos;s own{" "}
+            <a
+              href="https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-23-fire-emblem-fortunes-weave-part-1/"
+              className="underline"
+            >
+              Ask the Developer Vol. 23
+            </a>
+            , published 15 September 2026. Producer Masahiro Higuchi:{" "}
+            <em>
+              &quot;While this title is set in a world connected to Fire Emblem: Three Houses, both
+              the time period and the region are different. We developed the game with the guiding
+              principle that players should be able to fully enjoy it as a standalone title, even if
+              they aren&apos;t familiar with Fire Emblem: Three Houses. So rather than thinking of it
+              as a sequel, we&apos;d like players to see it as a new title.&quot;
+            </em>
+          </p>
+          <p>
+            Genki Yokota, producing for Nintendo, put the same point another way: the intention was
+            &quot;not to make a simple sequel&quot; but to build a new title in the same world, with a
+            story that stands entirely apart. Director Toshiyuki Kusakihara placed that world
+            geographically: the game takes place on the continent of Dagda, south of Fodlan, in a
+            region ruled by a god-led empire rather than by the church.
+          </p>
+          <p>
+            So neither label fits cleanly. Nintendo has never called this a sequel, and it has never
+            called it a prequel either; the interviews say the time period differs and leave the
+            direction of that difference unstated. What is safe to write, and what the game assumes, is
+            that Fortune&apos;s Weave is a standalone campaign in a shared world, with the same
+            continent-spanning mythology reachable through crests, relics and a handful of returning
+            names rather than through a continuing plot.
           </p>
         </section>
 

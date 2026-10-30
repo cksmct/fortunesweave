@@ -208,9 +208,10 @@ export default function ParaloguesPage() {
             The nine paralogues and their route locks
           </h2>
           <p>
-            Nine paralogues exist. The list below shows which routes can reach each one, derived from
-            the route locks recorded by the series wiki. The derived counts per route match the
-            counts reported by launch-week coverage, which is how these rows reached the cross-checked
+            Nine paralogues exist. The paralogue list below shows which routes can reach each one,
+            derived from the route locks recorded by the series wiki. The derived counts per route
+            match the counts reported by launch-week coverage, which is how these rows reached the
+            cross-checked
             tier.
           </p>
           <ul className="space-y-3">

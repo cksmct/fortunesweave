@@ -164,6 +164,17 @@ export default function CharactersPage() {
             units, and {factions.length} further characters are recorded as members of named faction
             armies rather than as recruits.
           </p>
+          <p>
+            Seven further units appear on the published growth tables without a line in the roster
+            snapshot this database was built from: Sofia and Centurio of the Dagdan Empire, Nathan and
+            Creek of the Kingdom of Arago, and Tahonia, Aswan and Klapka, who join during Part 3. Their
+            stats are recorded on the{" "}
+            <a href="/growth-rates/" className="underline">
+              growth rate page
+            </a>{" "}
+            under the faction each one arrives with; their recruitment windows are still open items
+            here, which is why they are noted rather than listed as confirmed recruits.
+          </p>
         </section>
 
         <section className="space-y-4">

@@ -76,3 +76,22 @@ Fetch digests are stored under competitor-profiles/raw/<slug>/2026-09-28/scrapes
 - Embedded the official trailer + one community analysis (Nagapedia) on the new page.
 
 **Net new standalone pages this week: 1 (expansion-pass).** This converts the breakout from a WATCH term into covered content, closing a gap every competitor already held.
+
+---
+
+## Round 4 update - 2026-10-30
+
+**KB size**: 11 profiles to 13, plus 1 watch-only entry. Added `fire-emblem-fortunes-weave-wiki.md` and `fireemblemfortunesweave-online.md`; `thegameswiki.md` recorded as blocked (Vercel checkpoint) rather than profiled.
+
+**Trigger**: weekly Google Trends (US, window 2026-10-23..2026-10-30, user-supplied CSV). The single Breakout row was **`fortune's weave datamine`** (interest 1); the highest risers were `fire emblem fortune's weave reviews` (+160%), `giant's meat` (+100%), `ao3` (+100%), `paralogue list` (+90%), `lazanibata` (+80%), `manga` (+70%), `is FE FW a sequel` (+70%), `growth rates` (+60%).
+
+**Look-alike guard**: four domains in this SERP differ from ours by one segment or suffix — `fortunesweave.wiki`, `fire-emblem-fortunes-weave.wiki`, `fireemblemfortunesweave.online` and `fortunesweave.wiki.fextralife.com`. Ours is `fortunesweave.online`. None of the four was treated as the home site, and none was cited as a source.
+
+**Coverage findings this round**:
+
+1. Growth-rate tables are absent from the entire fan-wiki layer: neither new profile has a single growth value, and neither does fortunesweave.co.uk or firefortunesweave.com. Only Serenes Forest and KeenGamer publish them, and neither is a guide site. That made a 63-character / 60-class table the highest-value build of the week.
+2. Datamine coverage is equally absent: `fireemblemfortunesweave.online` avoids the topic and is frozen on a 2026-08-16 snapshot; `fire-emblem-fortunes-weave.wiki` has no datamine section. The 2026-10-26 pass was covered by news outlets only, in one-post-each form, so a structured page has no guide-layer competitor.
+3. Manga has no competitor at all, in any tier.
+4. `fire-emblem-fortunes-weave.wiki` is the clearest template-farm seen on this topic so far: it contradicts itself on hero count (20+ / four / 5), chapter count (14 / 22 / "4") and tiering (Theodora A vs S) inside one homepage, and carries gacha vocabulary ("free gems", "summon recruiting", "traits reroll") that this game does not have.
+
+**Gap list carried forward**: per-character recruitment pages (Raider King still owns that long tail); quest guides for Gisco's Treasure, Lost Temple Cat and Missing Master; Key of the Diadem locations; a chapter table that beats the competing 14/22/4 counts.

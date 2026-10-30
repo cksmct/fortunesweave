@@ -43,6 +43,10 @@
                 "href": "/classes/"
               },
               {
+                "label": "Growth Rates",
+                "href": "/growth-rates/"
+              },
+              {
                 "label": "Supports & Romance",
                 "href": "/supports/"
               },
@@ -118,6 +122,14 @@
               {
                 "label": "Expansion Pass",
                 "href": "/expansion-pass/"
+              },
+              {
+                "label": "Datamine Findings",
+                "href": "/datamine/"
+              },
+              {
+                "label": "Official Manga",
+                "href": "/manga/"
               },
               {
                 "label": "Reviews & Impressions",

@@ -1,0 +1,29 @@
+{
+  "runId": "2026-10-30-fw",
+  "inboxBatch": [
+    "searched_with_rising-searches_queries_US_20261023-1025_20261030-1025.csv",
+    "searched_with_top-searches_queries_US_20261023-1025_20261030-1025.csv"
+  ],
+  "inboxHash": "US_20261023-1025_20261030-1025",
+  "startedAt": "2026-10-30",
+  "forceRerun": false,
+  "skipTrends": false,
+  "gamePlatform": "console",
+  "siteDomain": "fortunesweave.online",
+  "phases": {
+    "0": { "status": "done", "note": "用户提供 CSV（手动契约）；inbox-batch-check exit 0；单批次且新鲜；siteDomain=fortunesweave.online（既有配置，已与 seo.baseUrl 核对）" },
+    "1": { "status": "done", "note": "Breakout=fortune's weave datamine → 建 /datamine/；growth rates → 建 /growth-rates/；manga → 建 /manga/；另吸收 5 词、拒绝 5 词" },
+    "1.5": { "status": "skipped", "note": "console 平台无虚拟事件 API；update-config.events.autoDetect=false" },
+    "2": { "status": "skipped", "note": "console 平台无实时 stats 端点（statsTarget 为空，按规定不接 Roblox/Steam 抓取器）；改为静态成长率数据建设" },
+    "3": { "status": "done", "note": "4 次 web_search 发现 + 4 次 web_fetch 深读；KB 11→13 profile + 1 watch-only；证据 .evidence/3-competitors.txt" },
+    "3.5": { "status": "done", "note": "4 组派生检索词；4 候选全 EN_YES；仅嵌入 4eAmLCXvqRQ 到 /growth-rates/；/datamine/ 与 /manga/ 无适配视频，如实记录" },
+    "4": { "status": "done", "note": "npm run build exit 0；48 静态页；20 道审计全绿" },
+    "5": {
+      "status": "done",
+      "commitHash": "90abdc693b69bab3f160b87905af2a08ccecee8f",
+      "note": "gitCommit:false / gitPush:false → 未提交未推送，改动保留工作区；commitHash=当前 HEAD（契约等价分支）；indexnow 因未部署而主动跳过，部署后需手动 npm run submit-indexnow"
+    },
+    "6": { "status": "done", "note": "changelog.md 建立并记录本轮归因（日期/文件/区块/目的/基线）" },
+    "7": { "status": "done", "note": "归档 archive/2026-10-30/（CSV + run-report.md + run-state 副本）；public/out 无 CSV 污染；verify-run 已跑" }
+  }
+}

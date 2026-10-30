@@ -29,7 +29,7 @@ const FAQS = [
   {
     question: "Why do some class entries say not recorded?",
     answer:
-      "Because class data for this game cannot be read out of the files; it is measured by playing. Fields that a source has not reported are left explicitly empty rather than filled with a plausible number, and the class planner shows the same honesty in its output.",
+      "Because no source has reported that field yet. Class data on this page is compiled from in-game screens, captures and cross-checked reports rather than from a full stat export, so fields without a report stay explicitly empty instead of being filled with a plausible number, and the class planner reports the same gap in its output. Growth modifiers are the exception: those are printed on the status screen, so every class on the growth rate table carries a recorded value.",
   },
 ];
 
@@ -68,7 +68,11 @@ export default function ClassesPage() {
           <p>
             Two things make the system deeper than a simple upgrade ladder. First, growth rates depend
             on the class and the character together, so the same unit trains differently depending on
-            where you park it. Second, each class carries base stat modifiers and a mastery ability; a
+            where you park it; the per-class modifiers are tabulated on{" "}
+            <a href="/growth-rates/" className="underline">
+              the growth rate page
+            </a>
+            . Second, each class carries base stat modifiers and a mastery ability; a
             beginner class you master before moving on leaves you with a permanent ability, which is
             why the low tiers are worth finishing rather than skipping.
           </p>

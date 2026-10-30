@@ -62,8 +62,8 @@ export default function ReviewPage() {
             A roundup, not a verdict
           </h2>
           <p>
-            Fire Emblem: Fortune&apos;s Weave launched to a wide spread of critic and creator coverage. This
-            page collects the most substantial English-captioned reviews and impression pieces in one
+            Fire Emblem: Fortune&apos;s Weave reviews are scattered across outlets and video channels, so
+            this page collects the most substantial English-captioned reviews and impression pieces in one
             place so you can compare how different outlets read the same game. Every video below is
             oEmbed-verified and carries English subtitles; the text under each one is a short, attributed
             summary of that outlet&apos;s stance rather than a quote, because auto-captions are unreliable on

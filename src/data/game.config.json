@@ -310,6 +310,24 @@
       "title": "Reviews and Critic Impressions",
       "priority": "0.6",
       "changeFrequency": "monthly"
+    },
+    {
+      "path": "/growth-rates",
+      "title": "Character and Class Growth Rates",
+      "priority": "0.8",
+      "changeFrequency": "monthly"
+    },
+    {
+      "path": "/datamine",
+      "title": "Datamine Findings: Unused Units and DLC Assets",
+      "priority": "0.7",
+      "changeFrequency": "weekly"
+    },
+    {
+      "path": "/manga",
+      "title": "The Official Fortune's Weave Manga",
+      "priority": "0.6",
+      "changeFrequency": "monthly"
     }
   ]
 }
