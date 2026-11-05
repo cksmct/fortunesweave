@@ -1,0 +1,74 @@
+{
+  "runId": "2026-11-05-fortunesweave",
+  "inboxBatch": [
+    "searched_with_rising-searches_queries_US_20261029-1244_20261105-1244.csv",
+    "searched_with_top-searches_queries_US_20261029-1244_20261105-1244.csv"
+  ],
+  "inboxHash": "0af8053f84a4f3b9",
+  "startedAt": "2026-11-05T06:35:02.855Z",
+  "forceRerun": false,
+  "skipTrends": false,
+  "gamePlatform": "console",
+  "phases": {
+    "0": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:35:02.850Z"
+    },
+    "1": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:35:02.855Z"
+    },
+    "2": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:35:02.855Z"
+    },
+    "3": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:35:02.855Z"
+    },
+    "4": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:41:38.809Z"
+    },
+    "5": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:41:38.809Z",
+      "commitHash": "b5432af92734f371ab8854faff6c2265239b877f",
+      "note": "gitCommit=false; skipped by project config; hash records HEAD"
+    },
+    "6": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:41:38.809Z"
+    },
+    "7": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:41:38.809Z"
+    },
+    "0a": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:35:02.855Z"
+    },
+    "0b": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:35:02.855Z"
+    },
+    "0x": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:35:02.855Z"
+    },
+    "1.5": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:35:02.855Z"
+    },
+    "3.5": {
+      "status": "done",
+      "finishedAt": "2026-11-05T06:35:02.855Z"
+    }
+  },
+  "method": {
+    "trends": "user-provided CSV pair",
+    "statsRefresh": "none (console)",
+    "build": "inline env + npm run build",
+    "commit": "skipped by config"
+  }
+}

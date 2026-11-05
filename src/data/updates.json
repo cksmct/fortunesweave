@@ -1,8 +1,37 @@
 {
   "_comment": "唯一真源：首页 Latest Update 区块与 /updates/ 页都必须读本文件，严禁在 page.tsx 里写死数组。updates[0] 即首页 C 位。currentVersion 与 lastUpdated 必须与 game.config.json 的 game 字段一致（audit-updates.mjs 会比对）。",
-  "lastUpdated": "2026-09-28",
-  "currentVersion": "1.0.1",
+  "lastUpdated": "2026-10-14",
+  "currentVersion": "1.1.0",
   "updates": [
+    {
+      "slug": "version-1-1-0",
+      "date": "Oct 14, 2026",
+      "isoDate": "2026-10-14",
+      "title": "Version 1.1.0 adds Expansion Pass support",
+      "headline": "Official patch enables the paid add-on and adds a title-screen eShop link",
+      "description": "Nintendo released Version 1.1.0 on October 14, 2026. It adds support for the Fire Emblem: Fortune's Weave Expansion Pass and a DLC link to the eShop on the title screen, one day before Wave 1 went on sale on October 15. Version 1.0.1 (September 16, 2026) remains the launch-day update that granted four collaboration weapons.",
+      "badge": "Live",
+      "features": [
+        {
+          "icon": "Patch",
+          "label": "1.1.0",
+          "text": "Expansion Pass support",
+          "href": "/updates/"
+        },
+        {
+          "icon": "DLC",
+          "label": "Oct 15, 2026",
+          "text": "Wave 1 on sale",
+          "href": "/expansion-pass/"
+        },
+        {
+          "icon": "Source",
+          "label": "Nintendo Support",
+          "text": "Official patch history",
+          "href": "/updates/"
+        }
+      ]
+    },
     {
       "slug": "launch-and-1-0-1",
       "date": "Sep 17, 2026",
@@ -12,9 +41,24 @@
       "description": "The game released on Nintendo Switch 2 on September 17, 2026 at $69.99 digital / $79.99 physical, alongside version 1.0.1 and a free update that adds four collaboration weapons. This is the version baseline every page on this site is written against.",
       "badge": "Live",
       "features": [
-        { "icon": "Game", "label": "Sep 17, 2026", "text": "Worldwide release", "href": "/updates/" },
-        { "icon": "Patch", "label": "1.0.1", "text": "Launch-day update", "href": "/updates/" },
-        { "icon": "Free", "label": "4 weapons", "text": "Free collaboration update", "href": "/updates/" }
+        {
+          "icon": "Game",
+          "label": "Sep 17, 2026",
+          "text": "Worldwide release",
+          "href": "/updates/"
+        },
+        {
+          "icon": "Patch",
+          "label": "1.0.1",
+          "text": "Launch-day update",
+          "href": "/updates/"
+        },
+        {
+          "icon": "Free",
+          "label": "4 weapons",
+          "text": "Free collaboration update",
+          "href": "/updates/"
+        }
       ]
     }
   ]

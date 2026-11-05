@@ -11,6 +11,11 @@ import {
 
 const FAQS = [
   {
+    question: "Where is the Metacritic score for Fortune's Weave?",
+    answer:
+      "Metacritic is a third-party score aggregator. This page names each outlet and links to its review instead, so you can read the reasoning behind a verdict: Nintendo Life and GameSpot publish scored reviews, while Skill Up and Inside Games give unscored impressions.",
+  },
+  {
     question: "Is Fire Emblem: Fortune's Weave worth buying?",
     answer:
       "The major outlets gathered on this page lean positive: GameSpot frames the entry as a new high-water mark for the series, and several Switch 2-focused outlets call it a must-have exclusive. Worth, though, is subjective, so the videos below are collected as third-party criticism rather than a single score from this site.",

@@ -11,7 +11,12 @@ const FAQS = [
   {
     question: "Is Fire Emblem: Fortune\u0027s Weave on PC?",
     answer:
-      "No. It is a Nintendo Switch 2 console exclusive, released on September 17, 2026, and there is no PC version. If you are on a PC, the only way to play is on a Switch 2; third-party emulators are not something this site covers.",
+      "No. It is a Nintendo Switch 2 console exclusive, released on September 17, 2026, and Nintendo has not announced a PC version. The Switch 2 emulator projects that appeared in late October 2026, Eden-NX2 and Eglantine, are third-party software with their own early compatibility lists; this site documents the game on Nintendo hardware rather than emulator setups.",
+  },
+  {
+    question: "Can I play Fortune\u0027s Weave on the original Nintendo Switch?",
+    answer:
+      "No. Nintendo lists the game as a Nintendo Switch 2 exclusive, so the 2017 Switch, Switch Lite and Switch OLED cannot run it. There is no Switch 1 version or upgrade path.",
   },
   {
     question: "What is the core Fire Emblem: Fortune\u0027s Weave gameplay loop?",

@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-30",
+  "version": "2026-11-05",
   "_comment": "Generated from the two Google Trends exports in update-inbox (week 2026-09-23 to 2026-09-30). keywords are brand-plus-topic phrases that must appear in the target page body; pendingKeywords records demanded terms already published but not forced as phrases; rejectedKeywords records queries outside this site entity; decisionLog records the weekly tier call.",
   "keywords": [
     {
@@ -1095,92 +1095,259 @@
       "growth": "30%",
       "asOf": "2026-10-21"
     },
-    {"query":"/datamine/gi","target":"src/app/datamine/page.tsx","min":16,"interest":1,"growth":"Breakout","asOf":"2026-10-30"},
-    {"query":"/growth\\s+rates/gi","target":"src/app/growth-rates/page.tsx","min":8,"interest":1,"growth":"60%","asOf":"2026-10-30"},
-    {"query":"/manga/gi","target":"src/app/manga/page.tsx","min":23,"interest":0,"growth":"70%","asOf":"2026-10-30"},
-    {"query":"/giant.{0,2}s?\\s+meat/gi","target":"src/app/materials/page.tsx","min":1,"interest":0,"growth":"100%","asOf":"2026-10-30"},
-    {"query":"/sequel/gi","target":"src/app/about/page.tsx","min":4,"interest":0,"growth":"70%","asOf":"2026-10-30"},
-    {"query":"/paralogue\\s+list/gi","target":"src/app/paralogues/page.tsx","min":3,"interest":0,"growth":"90%","asOf":"2026-10-30"},
-    {"query":"/fortune.{0,7}s? +weave\\s+reviews?/gi","target":"src/app/review/page.tsx","min":2,"interest":0,"growth":"160%","asOf":"2026-10-30"},
-    {"query":"/datamine/gi","target":"src/app/about/page.tsx","min":3,"interest":1,"growth":"Breakout","asOf":"2026-10-30"}
+    {
+      "query": "/datamine/gi",
+      "target": "src/app/datamine/page.tsx",
+      "min": 16,
+      "interest": 1,
+      "growth": "Breakout",
+      "asOf": "2026-10-30"
+    },
+    {
+      "query": "/growth\\s+rates/gi",
+      "target": "src/app/growth-rates/page.tsx",
+      "min": 8,
+      "interest": 1,
+      "growth": "60%",
+      "asOf": "2026-10-30"
+    },
+    {
+      "query": "/manga/gi",
+      "target": "src/app/manga/page.tsx",
+      "min": 23,
+      "interest": 0,
+      "growth": "70%",
+      "asOf": "2026-10-30"
+    },
+    {
+      "query": "/giant.{0,2}s?\\s+meat/gi",
+      "target": "src/app/materials/page.tsx",
+      "min": 1,
+      "interest": 0,
+      "growth": "100%",
+      "asOf": "2026-10-30"
+    },
+    {
+      "query": "/sequel/gi",
+      "target": "src/app/about/page.tsx",
+      "min": 4,
+      "interest": 0,
+      "growth": "70%",
+      "asOf": "2026-10-30"
+    },
+    {
+      "query": "/paralogue\\s+list/gi",
+      "target": "src/app/paralogues/page.tsx",
+      "min": 3,
+      "interest": 0,
+      "growth": "90%",
+      "asOf": "2026-10-30"
+    },
+    {
+      "query": "/fortune.{0,7}s? +weave\\s+reviews?/gi",
+      "target": "src/app/review/page.tsx",
+      "min": 2,
+      "interest": 0,
+      "growth": "160%",
+      "asOf": "2026-10-30"
+    },
+    {
+      "query": "/datamine/gi",
+      "target": "src/app/about/page.tsx",
+      "min": 3,
+      "interest": 1,
+      "growth": "Breakout",
+      "asOf": "2026-10-30"
+    },
+    {
+      "query": "/emulator/gi",
+      "target": "src/app/gameplay/page.tsx",
+      "min": 1,
+      "asOf": "2026-11-05"
+    },
+    {
+      "query": "/on PC/gi",
+      "target": "src/app/gameplay/page.tsx",
+      "min": 1,
+      "asOf": "2026-11-05"
+    },
+    {
+      "query": "/Switch 1/gi",
+      "target": "src/app/gameplay/page.tsx",
+      "min": 1,
+      "asOf": "2026-11-05"
+    },
+    {
+      "query": "/Metacritic/gi",
+      "target": "src/app/review/page.tsx",
+      "min": 1,
+      "asOf": "2026-11-05"
+    },
+    {
+      "query": "/gift guide/gi",
+      "target": "src/app/gifts/page.tsx",
+      "min": 1,
+      "asOf": "2026-11-05"
+    },
+    {
+      "query": "/paralogue guide/gi",
+      "target": "src/data/paralogues.json",
+      "min": 1,
+      "asOf": "2026-11-05"
+    },
+    {
+      "query": "/best class/gi",
+      "target": "src/app/classes/page.tsx",
+      "min": 1,
+      "asOf": "2026-11-05"
+    },
+    {
+      "query": "/wonder leaves/gi",
+      "target": "src/app/materials/page.tsx",
+      "min": 1,
+      "asOf": "2026-11-05"
+    },
+    {
+      "query": "/Advanced License/gi",
+      "target": "src/app/classes/page.tsx",
+      "min": 1,
+      "asOf": "2026-11-05"
+    },
+    {
+      "query": "/romance/gi",
+      "target": "src/app/supports/page.tsx",
+      "min": 1,
+      "asOf": "2026-11-05"
+    }
   ],
   "lastRun": {
-    "week": "2026-10-23 to 2026-10-30",
+    "week": "2026-10-29 to 2026-11-05",
     "sources": [
-      "searched_with_rising-searches_queries_US_20261023-1025_20261030-1025.csv",
-      "searched_with_top-searches_queries_US_20261023-1025_20261030-1025.csv"
+      "searched_with_rising-searches_queries_US_20261029-1244_20261105-1244.csv",
+      "searched_with_top-searches_queries_US_20261029-1244_20261105-1244.csv"
     ],
+    "csvRows": {
+      "rising": 50,
+      "top": 50,
+      "uniqueQueries": 84
+    },
     "breakoutRows": [
-      "fortune's weave datamine (interest 1)"
-    ],
-    "newPagesThisWeek": [
       {
-        "path": "/datamine/",
-        "query": "fortune's weave datamine",
-        "interest": 1,
-        "growth": "Breakout",
-        "why": "The only Breakout row of the week, and the first file-level story on this game: 11 unused roster names, DLC lord obelisks with theme audio, a Maddening clear screen and a Macuil diadem. Reported by Nintendo Everything / ComicBook / TwistedVoxel / Output Lag on 2026-10-26 from Aveyn_Knight's pass. Captures the whole datamine cluster plus the eleven name queries."
-      },
-      {
-        "path": "/growth-rates/",
-        "query": "fortune's weave growth rates",
-        "interest": 1,
-        "growth": "60%",
-        "why": "A real data gap rather than a trend bet: growth rates are printed in game, both published tables cover 63 units, and nothing on this site had them. Also serves \"best class for each character\" and the per-character best-class queries."
-      },
-      {
-        "path": "/manga/",
-        "query": "fortune's weave manga",
+        "query": "eglantine",
         "interest": 0,
-        "growth": "70%",
-        "why": "Official licensed adaptation by Kyou Kazuro in Saikyou Jump / Jump+, two chapters published, English prologue via Nintendo Today!. Distinct intent from anything else on the site and directly answers the rising query."
+        "growth": "Breakout"
+      },
+      {
+        "query": "eglantine emulator",
+        "interest": 0,
+        "growth": "Breakout"
+      },
+      {
+        "query": "eden-nx2",
+        "interest": 0,
+        "growth": "Breakout"
       }
     ],
+    "breakoutDecision": {
+      "verdict": "NO_NEW_PAGE",
+      "newPages": 0,
+      "entityCheck": "All three are third-party Nintendo Switch 2 emulator projects released after the late-October 2026 jailbreak: Eden-NX2 is Takoroka's experimental Switch 2 branch of Eden, Eglantine (Djihads80/Eglantine) is a FOSS fork of Eden/Yuzu/Sudachi started by Camille LaVey. Cross-checked on 2026-11-05 against AxeeTech, RCG News, GameGPU, pro-gamer.gg and EmuCR. None is a game entity, a Fortune's Weave release, or an official Nintendo program.",
+      "adjacentCheck": "The rising rows fire emblem fortune's weave emulator (450%, interest 1) and fire emblem fortune's weave pc (150%, interest 1) show a real cross-intent, but Nintendo's product page states only on Nintendo Switch 2, no PC version is announced, Nintendo is not a participant in either emulator project, no game-specific compatibility list exists, and this site has no first-party test data.",
+      "valueGate": "All three Breakout rows have search interest 0; the two derived cross-queries have interest 1. Below the roughly 20 incremental clicks per month threshold used before creating a new URL.",
+      "integrityGate": "An emulator setup or compatibility page would leave the single-game source-reported scope, has no verifiable primary source, and drifts into copyright-sensitive instructions that emulator sites already own.",
+      "absorbedInto": [
+        "src/app/gameplay/page.tsx: existing PC FAQ now names Eden-NX2 and Eglantine, states no PC version is announced, and scopes the site to Nintendo hardware with no links or setup steps",
+        "src/app/gameplay/page.tsx: new FAQ answers the original Nintendo Switch / Switch 1 query"
+      ],
+      "monitored": [
+        "fire emblem fortune's weave emulator",
+        "fire emblem fortune's weave pc",
+        "switch 2 emulator"
+      ],
+      "revisitIf": "Nintendo announces a PC release or an official legacy/cloud port, or the cross-queries reach interest >= 5 for two consecutive weeks"
+    },
+    "newPagesThisWeek": [],
     "absorbedThisWeek": [
       {
-        "query": "giant's meat",
-        "target": "src/app/materials/page.tsx",
-        "why": "Apostrophe spelling of Giants' Meat, which the existing regex did not match. Phrase added to the quick-answers paragraph."
+        "query": "fire emblem fortune's weave emulator / pc",
+        "target": "src/app/gameplay/page.tsx"
       },
       {
-        "query": "is fire emblem fortune's weave a sequel",
-        "target": "src/app/about/page.tsx",
-        "why": "Answered with the official Ask the Developer Vol. 23 quotes (Higuchi and Yokota) rather than a new URL; official position is \"new title in the same world\", not sequel or prequel."
+        "query": "fire emblem fortune's weave switch 1",
+        "target": "src/app/gameplay/page.tsx"
       },
       {
-        "query": "fire emblem fortune's weave reviews",
-        "target": "src/app/review/page.tsx",
-        "why": "/review already covers the cluster; the plural \"reviews\" phrasing was added to the intro."
+        "query": "fire emblem fortune's weave metacritic",
+        "target": "src/app/review/page.tsx"
       },
       {
-        "query": "fire emblem fortune's weave paralogue list",
-        "target": "src/app/paralogues/page.tsx",
-        "why": "List intent already served by the nine-paralogue table; \"paralogue list\" phrasing added."
+        "query": "fortune's weave gift guide",
+        "target": "src/app/gifts/page.tsx"
       },
       {
-        "query": "esmeralda best class",
-        "target": "src/components/../app/growth-rates/page.tsx",
-        "why": "Per-character best-class lookups now resolve on the growth table, which carries a suggested class per unit, and on /tools/class-planner/."
+        "query": "fire emblem fortune's weave paralogue guide",
+        "target": "src/data/paralogues.json"
+      },
+      {
+        "query": "fire emblem fortune's weave best class for each character",
+        "target": "src/app/classes/page.tsx"
+      },
+      {
+        "query": "fortune's weave wonder leaves / pepper leaves / giant's meat / sandworm meat",
+        "target": "src/app/materials/page.tsx"
+      },
+      {
+        "query": "fire emblem fortune's weave advanced license",
+        "target": "src/app/classes/page.tsx"
+      },
+      {
+        "query": "fire emblem fortune's weave romance options",
+        "target": "src/app/supports/page.tsx"
+      },
+      {
+        "query": "fire emblem fortune's weave dlc / review / wiki / map / characters",
+        "target": "existing hub pages"
       }
     ],
     "rejectedThisWeek": [
       {
-        "query": "fire emblem fortune's weave ao3",
-        "why": "Archive of Our Own is a fan-fiction host, not game content; nothing on this site can answer it better than AO3 itself."
+        "query": "eglantine / eglantine emulator / eden-nx2 / switch 2 emulator",
+        "reason": "Third-party Switch 2 emulator projects; interest 0; no official PC version; out of scope and absent verifiable game-specific data. Absorbed as platform FAQ instead."
       },
       {
-        "query": "serenes forest / serenes forest fortune's weave",
-        "why": "A third-party reference site, not a game entity. Cited as a source on the growth page instead."
+        "query": "fire emblem engage / ocarina of time remake / final fantasy resonance",
+        "reason": "Different game entities."
       },
       {
-        "query": "switch 2 / switch 2 games / best switch 2 games / final fantasy resonance",
-        "why": "Platform, platform list and an unrelated Square Enix title; outside this site's single-game scope."
+        "query": "fire emblem / switch 2 / switch 2 games / best switch 2 games / nintendo switch 2",
+        "reason": "Series or hardware queries, outside the single-game scope."
       },
       {
-        "query": "lazanibata",
-        "why": "Still no Fortune's Weave source confirming the name after four weekly re-checks; stays unverified and unpublished."
+        "query": "tv tropes fire emblem fortune's weave / fire emblem fortune's weave tv tropes / serenes forest",
+        "reason": "Third-party reference sites, not game content."
+      },
+      {
+        "query": "hakuren / yuna mei / dagdan collection / fire emblem fortune's weave sales",
+        "reason": "No attributable source found after re-check; sales figures are not published by Nintendo in the sources reviewed. Left unverified and unpublished."
+      },
+      {
+        "query": "fire emblem fortune's weave character tier list / desert map / main character",
+        "reason": "Existing hub pages already serve the intent; no sourced incremental data to justify a standalone URL."
       }
-    ]
+    ],
+    "rulesAdded": [
+      "/emulator/gi x2",
+      "/on PC/gi x1",
+      "/Switch 1/gi x1",
+      "/Metacritic/gi x2",
+      "/gift guide/gi x1",
+      "/paralogue guide/gi x9",
+      "/best class/gi x2",
+      "/wonder leaves/gi x7",
+      "/Advanced License/gi x3",
+      "/romance/gi x12"
+    ],
+    "rulesNotEnforced": []
   },
   "pendingKeywords": [
     {

@@ -30,7 +30,7 @@ const FAQS = [
   {
     question: "Which version of the game is this written for?",
     answer:
-      "Version 1.0.1 is the newest build with a documented patch note: the launch-day update of September 17, 2026, which also carried the free collaboration-weapon update. The paid Expansion Pass that followed on October 15 is tracked on its own page, because wave content is not a patch entry.",
+      "Version 1.1.0 (October 14, 2026) is the newest build with a documented patch note: it adds support for the Expansion Pass and a DLC link on the title screen. Version 1.0.1 (September 16, 2026) was the launch-day update that carried the free collaboration weapons. The paid Expansion Pass that followed on October 15 is tracked on its own page, because wave content is not a patch entry.",
   },
   {
     question: "How is the data on this site sourced?",

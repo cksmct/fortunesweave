@@ -1,57 +1,65 @@
 {
-  "inbox": "update-inbox",
+  "_comment": "Downstream single source of truth. siteLanguage is the language of the site content (this site is English only). reportLang is the language of the run report. Placeholder values must be replaced.",
   "siteDomain": "fortunesweave.online",
-  "trendsUrl": "https://trends.google.com/explore?date=now%207-d&geo=US&q=Fortune%27s%2520Weave%2CGPTs",
-  "gamePlatform": "auto",
+  "statsTarget": "",
+  "trendsUrl": "https://trends.google.com/explore?date=now%207-d&geo=US&q=fire%20emblem%20fortune%27s%20weave",
+  "gamePlatform": "console",
+  "statsRefresh": "none",
+  "gameName": "Fire Emblem: Fortune's Weave",
+  "siteLanguage": "en",
+  "build": "npm run build",
+  "inbox": "update-inbox",
+  "reportLang": "zh",
+  "competitorKbPath": "competitor-profiles",
   "skills": {
     "trends": "google-trends-to-pages",
-    "data": "roblox-game-data-scraper",
-    "dataSteam": "steam-game-seo-data-sync",
     "competitor": "competitor-profiling"
   },
-  "build": "npm run build",
   "audits": {
-    "trend": "node scripts/audit-trend-coverage.mjs",
-    "data": "node scripts/audit-data.mjs",
-    "media": "node scripts/audit-media-integrity.mjs",
-    "events": "node scripts/audit-events.mjs",
+    "site": "node scripts/audit-site.mjs",
+    "seoMeta": "node scripts/audit-seo-meta.mjs",
     "hero": "node scripts/audit-hero.mjs",
-    "updates": "node scripts/audit-updates.mjs",
-    "nav": "node scripts/audit-orphans.mjs",
-    "author": "node scripts/audit-author-eeat.mjs",
+    "nav": "node scripts/audit-nav.mjs",
+    "headerFooter": "node scripts/audit-header-footer.mjs",
+    "orphans": "node scripts/audit-orphans.mjs",
+    "links": "node scripts/audit-links.mjs",
+    "thin": "node scripts/audit-thin-content.mjs",
     "lang": "node scripts/audit-language.mjs",
-    "trustCopy": "node scripts/audit-trust-copy.mjs"
+    "trustCopy": "node scripts/audit-trust-copy.mjs",
+    "sources": "node scripts/audit-sources.mjs",
+    "author": "node scripts/audit-author-eeat.mjs",
+    "uiIntegrity": "node scripts/audit-ui-integrity.mjs",
+    "data": "node scripts/audit-data.mjs",
+    "drift": "node scripts/audit-data-drift.mjs",
+    "updates": "node scripts/audit-updates.mjs",
+    "media": "node scripts/audit-media-integrity.mjs",
+    "trend": "node scripts/audit-trend-coverage.mjs",
+    "browserslist": "node scripts/audit-browserslist-polyfills.mjs"
   },
-  "competitorKbPath": "competitor-profiles",
-  "gameName": "",
-  "platform": "Roblox",
-  "siteLanguage": "en",
-  "cjkAllowQuoted": true,
-  "cjkAllowList": [],
-  "statsTarget": "src/data/gameStats.ts",
-  "statsRefresh": "local",
-  "competitorAudit": {
-    "keywords": [
-    ]
-  },
-  "events": {
-    "autoDetect": true,
-    "autoPromote": true,
-    "autoArchive": true,
-    "autoCreatePages": false
-  },
-  "robloxGameUrl": "",
   "videoIntel": {
-    "enabled": false,
+    "enabled": true,
     "searchTerms": [],
     "maxPerTerm": 6,
+    "probeCap": 16,
     "onlyWithCaptions": true,
     "autoDeriveTerms": true
   },
-  "indexnow": false,
-  "excludeRunState": true,
+  "indexnow": true,
   "gitCommit": false,
   "gitPush": false,
   "forceRerun": false,
-  "buildNote": "Phase 4 must export CODEBUDDY_SAFE_DELETE_ENABLED=0 before running in CodeBuddy; this repo has no project-level build script."
+  "excludeRunState": true,
+  "events": {
+    "autoDetect": false,
+    "autoCreatePages": false,
+    "note": "Console game: no virtual events API exists, so event scaffolding is disabled on purpose."
+  },
+  "competitorAudit": {
+    "keywords": [
+      "fortune's weave",
+      "fire emblem fortune",
+      "fortunesweave"
+    ]
+  },
+  "statsTargetNote": "Console platform has no live stats endpoint, so statsTarget stays empty on purpose; never attach a Roblox or Steam scraper to a Nintendo game."
 }
