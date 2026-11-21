@@ -1,0 +1,27 @@
+{
+  "runId": "one-click-2026-11-21",
+  "inboxBatch": [
+    "searched_with_rising-searches_queries_US_20261114-2011_20261121-2011.csv",
+    "searched_with_top-searches_queries_US_20261114-2011_20261121-2011.csv"
+  ],
+  "inboxHash": "manual-place-20261121",
+  "startedAt": "2026-11-21T00:00:00.000Z",
+  "forceRerun": false,
+  "skipTrends": false,
+  "gamePlatform": "console",
+  "phases": {
+    "0": { "status": "done", "finishedAt": "2026-11-21T00:01:00.000Z" },
+    "0a": { "status": "done", "finishedAt": "2026-11-21T00:01:00.000Z", "note": "trendsUrl configured; user manually placed 2 CSVs (third state), no fetch run" },
+    "0b": { "status": "done", "finishedAt": "2026-11-21T00:01:00.000Z", "note": "inbox-batch-check exit 0: unique batch, 0 days old" },
+    "0x": { "status": "done", "finishedAt": "2026-11-21T00:01:00.000Z" },
+    "1": { "status": "done", "finishedAt": "2026-11-21T00:10:00.000Z" },
+    "1.5": { "status": "done", "finishedAt": "2026-11-21T00:10:00.000Z", "note": "events.autoDetect=false on console project; no event API; skipped by design" },
+    "2": { "status": "done", "finishedAt": "2026-11-21T00:15:00.000Z", "note": "console/statsRefresh=none: community-source diff + verified dates, no live API" },
+    "3": { "status": "done", "finishedAt": "2026-11-21T00:30:00.000Z" },
+    "3.5": { "status": "done", "finishedAt": "2026-11-21T01:00:00.000Z" },
+    "4": { "status": "done", "finishedAt": "2026-11-21T01:10:00.000Z", "note": "build.cmd EXIT=0; all postbuild audits green" },
+    "5": { "status": "done", "finishedAt": "2026-11-21T01:15:00.000Z", "commitHash": "0c4fe2b306cab28faf037ba2b331f2072a9b0156", "note": "gitCommit=false/gitPush=false; hash records HEAD; indexnow=true submitted 4 URLs" },
+    "6": { "status": "done", "finishedAt": "2026-11-21T01:15:00.000Z" },
+    "7": { "status": "done", "finishedAt": "2026-11-21T01:20:00.000Z" }
+  }
+}

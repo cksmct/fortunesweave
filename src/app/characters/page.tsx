@@ -42,6 +42,16 @@ const FAQS = [
     answer:
       "Going by the requirement rows published by the sources checked, Cai currently has the largest recorded set of recruitment entries, but that reflects how thoroughly each route has been written up rather than a claim that one path is better supplied. Every route army can also recruit the four unaffiliated clans.",
   },
+  {
+    question: "How do I recruit Dante in Fortune\u0027s Weave?",
+    answer:
+      "Dante is a recruitable writer in the Fiery Mane. Two community guides disagree on the exact terms as of November 21, 2026: Nightly Gaming Binge lists Support Level two with a Hard negotiation on Cai\u0027s route and a Renown Level ten requirement, while Fextralife lists Part I Chapter five, Support Level three and an eight thousand gold payment on that same route. The two guides also differ on Dietrich, Leda and Theodora. We publish both figures side by side rather than pick one, and neither is an official Nintendo value: check Dante\u0027s Character Info screen in Dagsion before spending gold.",
+  },
+  {
+    question: "Is it better to recruit characters as early as possible?",
+    answer:
+      "No stat bonus has been shown for recruiting a unit early. A detailed recruitment guide maintained by Output Lag and checked against patch one point one reports that early recruits simply get more chapters to gain levels, weapon ranks and Support; it does not give them inherently better growths. Recruit when the requirement is convenient for your route, and use the in-game Character Info screen as the final word on the current numbers.",
+  },
 ];
 
 export const metadata: Metadata = generateSEOMetadata({
@@ -469,6 +479,34 @@ The Fire Emblem: Fortune&apos;s Weave characters on this page are grouped by the
             </ul>
             <p className="mt-3 text-xs text-zinc-600 dark:text-zinc-400">Summarised from the creator&apos;s auto-generated English captions and reworded; treat names and figures as the creator&apos;s wording rather than checked values.</p>
           </div>
+        </section>
+
+        <section className="space-y-6 rounded-2xl border border-white/10 bg-[#1b2130]/70 p-6 shadow-xl backdrop-blur-sm sm:p-8">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
+            Route-by-route recruitment tier lists (creator picks)
+          </h2>
+          <p>
+            These community tier lists rank who is worth recruiting early on a given Flame Lord's path.
+            They are one creator's opinions from an early-hard-mode playthrough, not official rankings or settled stats;
+            use the per-route requirement table above as the source of truth for who you can actually recruit.
+          </p>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div className="space-y-2">
+              <YouTubeEmbed
+                videoId="lj-RO6CyAXo"
+                title="CAI Recruitment TIER LIST – Fire Emblem: Fortune's Weave"
+              />
+              <p className="text-xs text-zinc-600 dark:text-zinc-400">Jay Dunna ranks recruits for Cai. Captions highlight Noctula as an early renown-four pickup with Warrior's Clarity, and an early Guzran as a physical crit dealer.</p>
+            </div>
+            <div className="space-y-2">
+              <YouTubeEmbed
+                videoId="mvbw3XxlW9g"
+                title="LEDA Recruitment TIER LIST - Fire Emblem: Fortune's Weave"
+              />
+              <p className="text-xs text-zinc-600 dark:text-zinc-400">Jay Dunna ranks recruits for Leda. Captions note Katana works best as a mage with Excalibur, Physic and Warp rather than as a Wing Soldier.</p>
+            </div>
+          </div>
+          <p className="text-xs text-zinc-600 dark:text-zinc-400">Creator opinions summarised from auto-generated English captions, seen 21 November 2026; names and values reflect the creator's wording.</p>
         </section>
 
       </main>

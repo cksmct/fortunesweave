@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-05",
+  "version": "2026-11-21",
   "_comment": "Generated from the two Google Trends exports in update-inbox (week 2026-09-23 to 2026-09-30). keywords are brand-plus-topic phrases that must appear in the target page body; pendingKeywords records demanded terms already published but not forced as phrases; rejectedKeywords records queries outside this site entity; decisionLog records the weekly tier call.",
   "keywords": [
     {
@@ -1218,32 +1218,51 @@
       "target": "src/app/supports/page.tsx",
       "min": 1,
       "asOf": "2026-11-05"
+    },
+    {
+      "query": "/dante/gi",
+      "target": "src/app/characters/page.tsx",
+      "min": 1,
+      "interest": 1,
+      "growth": "50%",
+      "asOf": "2026-11-21"
+    },
+    {
+      "query": "/dagdan collection/gi",
+      "target": "src/app/expansion-pass/page.tsx",
+      "min": 1,
+      "interest": 0,
+      "growth": "60%",
+      "asOf": "2026-11-21"
+    },
+    {
+      "query": "/collector.s edition/gi",
+      "target": "src/app/expansion-pass/page.tsx",
+      "min": 1,
+      "interest": 0,
+      "growth": "30%",
+      "asOf": "2026-11-21"
     }
   ],
   "lastRun": {
-    "week": "2026-10-29 to 2026-11-05",
+    "week": "2026-11-14 to 2026-11-21",
     "sources": [
-      "searched_with_rising-searches_queries_US_20261029-1244_20261105-1244.csv",
-      "searched_with_top-searches_queries_US_20261029-1244_20261105-1244.csv"
+      "searched_with_rising-searches_queries_US_20261114-2011_20261121-2011.csv",
+      "searched_with_top-searches_queries_US_20261114-2011_20261121-2011.csv"
     ],
     "csvRows": {
       "rising": 50,
       "top": 50,
-      "uniqueQueries": 84
+      "uniqueQueries": 87
     },
     "breakoutRows": [
       {
-        "query": "eglantine",
+        "query": "control resonant",
         "interest": 0,
         "growth": "Breakout"
       },
       {
-        "query": "eglantine emulator",
-        "interest": 0,
-        "growth": "Breakout"
-      },
-      {
-        "query": "eden-nx2",
+        "query": "007 first light",
         "interest": 0,
         "growth": "Breakout"
       }
@@ -1251,101 +1270,59 @@
     "breakoutDecision": {
       "verdict": "NO_NEW_PAGE",
       "newPages": 0,
-      "entityCheck": "All three are third-party Nintendo Switch 2 emulator projects released after the late-October 2026 jailbreak: Eden-NX2 is Takoroka's experimental Switch 2 branch of Eden, Eglantine (Djihads80/Eglantine) is a FOSS fork of Eden/Yuzu/Sudachi started by Camille LaVey. Cross-checked on 2026-11-05 against AxeeTech, RCG News, GameGPU, pro-gamer.gg and EmuCR. None is a game entity, a Fortune's Weave release, or an official Nintendo program.",
-      "adjacentCheck": "The rising rows fire emblem fortune's weave emulator (450%, interest 1) and fire emblem fortune's weave pc (150%, interest 1) show a real cross-intent, but Nintendo's product page states only on Nintendo Switch 2, no PC version is announced, Nintendo is not a participant in either emulator project, no game-specific compatibility list exists, and this site has no first-party test data.",
-      "valueGate": "All three Breakout rows have search interest 0; the two derived cross-queries have interest 1. Below the roughly 20 incremental clicks per month threshold used before creating a new URL.",
-      "integrityGate": "An emulator setup or compatibility page would leave the single-game source-reported scope, has no verifiable primary source, and drifts into copyright-sensitive instructions that emulator sites already own.",
-      "absorbedInto": [
-        "src/app/gameplay/page.tsx: existing PC FAQ now names Eden-NX2 and Eglantine, states no PC version is announced, and scopes the site to Nintendo hardware with no links or setup steps",
-        "src/app/gameplay/page.tsx: new FAQ answers the original Nintendo Switch / Switch 1 query"
-      ],
+      "entityCheck": "Both Breakout rows are unrelated third-party games: CONTROL Resonant is Remedy Entertainment''s 2026 sequel to Control (PS5/Xbox/PC/Mac, launched September 24, 2026, per Remedy''s official site); 007 First Light is IO Interactive''s James Bond game (PS5/Xbox/PC, launched May 27, 2026, per IOI''s official news). Neither is Fortune''s Weave, a Switch 2 exclusive, nor a Nintendo-published program. Checked 2026-11-21.",
+      "adjacentCheck": "The game awards and game awards 2026 rows (1,350% and 1,000%, interest 1/0) trace to The Game Awards 2026 nominations announced November 17, 2026. Nintendo leads with 12 nominations, but Fortune''s Weave is not among the reported nominees; 007 First Light and Ocarina of Time are. This site''s game is not a participant, so no crossover page is warranted.",
+      "valueGate": "Both Breakout rows carry search interest 0, and the Game Awards rows carry interest 1/0. All are far below the roughly 20 incremental clicks per month gate used for a new URL.",
+      "integrityGate": "A page about another publisher''s game, or about an awards show our game did not enter, would break this site''s single-game scope and carry no verifiable first-party data.",
+      "absorbedInto": [],
       "monitored": [
-        "fire emblem fortune's weave emulator",
-        "fire emblem fortune's weave pc",
-        "switch 2 emulator"
+        "control resonant",
+        "007 first light",
+        "game awards 2026"
       ],
-      "revisitIf": "Nintendo announces a PC release or an official legacy/cloud port, or the cross-queries reach interest >= 5 for two consecutive weeks"
+      "revisitIf": "Nintendo announces a Fortune''s Weave nomination or a cross-promotion with either title, or any of these queries reaches interest >= 5 for two consecutive weeks."
     },
     "newPagesThisWeek": [],
     "absorbedThisWeek": [
       {
-        "query": "fire emblem fortune's weave emulator / pc",
-        "target": "src/app/gameplay/page.tsx"
+        "query": "fire emblem fortune''s weave dante",
+        "target": "src/app/characters/page.tsx"
       },
       {
-        "query": "fire emblem fortune's weave switch 1",
-        "target": "src/app/gameplay/page.tsx"
-      },
-      {
-        "query": "fire emblem fortune's weave metacritic",
-        "target": "src/app/review/page.tsx"
-      },
-      {
-        "query": "fortune's weave gift guide",
-        "target": "src/app/gifts/page.tsx"
-      },
-      {
-        "query": "fire emblem fortune's weave paralogue guide",
-        "target": "src/data/paralogues.json"
-      },
-      {
-        "query": "fire emblem fortune's weave best class for each character",
-        "target": "src/app/classes/page.tsx"
-      },
-      {
-        "query": "fortune's weave wonder leaves / pepper leaves / giant's meat / sandworm meat",
-        "target": "src/app/materials/page.tsx"
-      },
-      {
-        "query": "fire emblem fortune's weave advanced license",
-        "target": "src/app/classes/page.tsx"
-      },
-      {
-        "query": "fire emblem fortune's weave romance options",
-        "target": "src/app/supports/page.tsx"
-      },
-      {
-        "query": "fire emblem fortune's weave dlc / review / wiki / map / characters",
-        "target": "existing hub pages"
+        "query": "fire emblem fortune''s weave dagdan collection / collector''s edition",
+        "target": "src/app/expansion-pass/page.tsx"
       }
     ],
     "rejectedThisWeek": [
       {
-        "query": "eglantine / eglantine emulator / eden-nx2 / switch 2 emulator",
-        "reason": "Third-party Switch 2 emulator projects; interest 0; no official PC version; out of scope and absent verifiable game-specific data. Absorbed as platform FAQ instead."
+        "query": "control resonant / 007 first light",
+        "reason": "Unrelated third-party games; interest 0."
       },
       {
-        "query": "fire emblem engage / ocarina of time remake / final fantasy resonance",
+        "query": "game awards / game awards 2026",
+        "reason": "Awards-show news; this game is not a nominee; interest 1/0."
+      },
+      {
+        "query": "mina the hollower / phantom blade zero / final fantasy resonance / fire emblem engage",
         "reason": "Different game entities."
       },
       {
-        "query": "fire emblem / switch 2 / switch 2 games / best switch 2 games / nintendo switch 2",
-        "reason": "Series or hardware queries, outside the single-game scope."
+        "query": "fire emblem fortune''s weave ao3",
+        "reason": "Fan-fiction platform, not game content."
       },
       {
-        "query": "tv tropes fire emblem fortune's weave / fire emblem fortune's weave tv tropes / serenes forest",
-        "reason": "Third-party reference sites, not game content."
+        "query": "fefw recomp / fire emblem fortune''s weave dump",
+        "reason": "Emulator or ROM-adjacent queries; out of scope and no first-party data."
       },
       {
-        "query": "hakuren / yuna mei / dagdan collection / fire emblem fortune's weave sales",
-        "reason": "No attributable source found after re-check; sales figures are not published by Nintendo in the sources reviewed. Left unverified and unpublished."
-      },
-      {
-        "query": "fire emblem fortune's weave character tier list / desert map / main character",
-        "reason": "Existing hub pages already serve the intent; no sourced incremental data to justify a standalone URL."
+        "query": "fire emblem fortune''s weave sales / voice actors",
+        "reason": "No attributable Nintendo source; interest 0/1."
       }
     ],
     "rulesAdded": [
-      "/emulator/gi x2",
-      "/on PC/gi x1",
-      "/Switch 1/gi x1",
-      "/Metacritic/gi x2",
-      "/gift guide/gi x1",
-      "/paralogue guide/gi x9",
-      "/best class/gi x2",
-      "/wonder leaves/gi x7",
-      "/Advanced License/gi x3",
-      "/romance/gi x12"
+      "/dante/gi x1",
+      "/dagdan collection/gi x1",
+      "/collector.s edition/gi x1"
     ],
     "rulesNotEnforced": []
   },

@@ -30,6 +30,11 @@ const FAQS = [
     answer:
       "Through the official Nintendo eShop listing for Fire Emblem: Fortune's Weave. Buy it only from Nintendo's official store to avoid third-party key resellers.",
   },
+  {
+    question: "Does the Dagdan Collection include the Expansion Pass?",
+    answer:
+      "No. Nintendo's official store page lists the Dagdan Collection as a physical special edition containing a steelbook case, character art cards, a map of Dagda and an artbook. The Expansion Pass is sold separately in the eShop as a paid DLC bundle. Buying the collector's edition does not add the pass to your account.",
+  },
 ];
 
 export const metadata: Metadata = generateSEOMetadata({
@@ -484,6 +489,34 @@ export default function ExpansionPassPage() {
             are updated to match.
           </p>
         </section>
+
+        <section className="space-y-4">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
+            Dagdan Collection and the Expansion Pass
+          </h2>
+          <p>
+            Searches for the Dagdan Collection, the collector's edition and the Dagdan Collection unboxing all point to the same physical special edition, not to a second DLC tier. Nintendo's official store page lists its contents as a steelbook case, character art cards, a map of Dagda and an artbook; the base game released September 17, 2026.
+          </p>
+          <p>
+            That edition is separate from the Expansion Pass described on this page. The official store page lists the Expansion Pass as its own paid DLC bundle, so owning the Dagdan Collection does not unlock Wave 1, Wave 2 or Wave 3. Check the eShop listing before you buy if your goal is the new units and story rather than the physical extras.
+          </p>
+        </section>
+
+        <section className="space-y-6 rounded-2xl border border-white/10 bg-[#1b2130]/70 p-6 shadow-xl backdrop-blur-sm sm:p-8">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
+            Wave 1 in motion: DLC walkthrough
+          </h2>
+          <p>
+            A full walkthrough of Expansion Pass Wave 1 for players who want to see the new content in context before deciding whether the pass is worth it. The captions confirm the three-wave structure and the prototype-weapon and outfit additions described in Nintendo's announcement.
+          </p>
+          <div className="mx-auto max-w-3xl overflow-hidden rounded-xl">
+            <YouTubeEmbed
+              videoId="MXjT0bbScoY"
+              title="Fire Emblem Fortune's Weave - Full DLC WAVE 1 Walkthrough"
+            />
+          </div>
+        </section>
+
       </main>
     </>
   );
