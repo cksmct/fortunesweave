@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-21",
+  "version": "2026-11-28",
   "_comment": "Generated from the two Google Trends exports in update-inbox (week 2026-09-23 to 2026-09-30). keywords are brand-plus-topic phrases that must appear in the target page body; pendingKeywords records demanded terms already published but not forced as phrases; rejectedKeywords records queries outside this site entity; decisionLog records the weekly tier call.",
   "keywords": [
     {
@@ -1242,87 +1242,152 @@
       "interest": 0,
       "growth": "30%",
       "asOf": "2026-11-21"
+    },
+    {
+      "query": "/playtime/gi",
+      "target": "src/app/review/page.tsx",
+      "min": 2,
+      "interest": 0,
+      "growth": "110%",
+      "asOf": "2026-11-28"
+    },
+    {
+      "query": "/how long/gi",
+      "target": "src/app/review/page.tsx",
+      "min": 1,
+      "interest": 1,
+      "growth": "20%",
+      "asOf": "2026-11-28"
+    },
+    {
+      "query": "/prequel or a sequel/gi",
+      "target": "src/app/about/page.tsx",
+      "min": 1,
+      "interest": 0,
+      "growth": "140%",
+      "asOf": "2026-11-28"
+    },
+    {
+      "query": "/physical copy/gi",
+      "target": "src/app/expansion-pass/page.tsx",
+      "min": 1,
+      "interest": 0,
+      "growth": "110%",
+      "asOf": "2026-11-28"
     }
   ],
   "lastRun": {
-    "week": "2026-11-14 to 2026-11-21",
+    "week": "2026-11-21 to 2026-11-28",
     "sources": [
-      "searched_with_rising-searches_queries_US_20261114-2011_20261121-2011.csv",
-      "searched_with_top-searches_queries_US_20261114-2011_20261121-2011.csv"
+      "searched_with_rising-searches_queries_US_20261121-1238_20261128-1238.csv",
+      "searched_with_top-searches_queries_US_20261121-1238_20261128-1238.csv"
     ],
     "csvRows": {
       "rising": 50,
       "top": 50,
-      "uniqueQueries": 87
+      "uniqueQueries": 82
     },
+    "breakoutNote": "This export expresses rising rows as numeric increase percentages rather than the literal token Breakout. The six rows at >=100% are treated as breakout-equivalent and judged one by one.",
     "breakoutRows": [
       {
-        "query": "control resonant",
+        "query": "nintendo switch 2 black friday deals",
         "interest": 0,
-        "growth": "Breakout"
+        "growth": "200%"
       },
       {
-        "query": "007 first light",
+        "query": "fire emblem fortune's weave best buy",
         "interest": 0,
-        "growth": "Breakout"
+        "growth": "150%"
+      },
+      {
+        "query": "is fortune's weave a prequel or sequel",
+        "interest": 0,
+        "growth": "140%"
+      },
+      {
+        "query": "splatoon raiders",
+        "interest": 0,
+        "growth": "130%"
+      },
+      {
+        "query": "fire emblem fortune's weave physical copy",
+        "interest": 0,
+        "growth": "110%"
+      },
+      {
+        "query": "fire emblem fortune's weave playtime",
+        "interest": 0,
+        "growth": "110%"
       }
     ],
     "breakoutDecision": {
       "verdict": "NO_NEW_PAGE",
       "newPages": 0,
-      "entityCheck": "Both Breakout rows are unrelated third-party games: CONTROL Resonant is Remedy Entertainment''s 2026 sequel to Control (PS5/Xbox/PC/Mac, launched September 24, 2026, per Remedy''s official site); 007 First Light is IO Interactive''s James Bond game (PS5/Xbox/PC, launched May 27, 2026, per IOI''s official news). Neither is Fortune''s Weave, a Switch 2 exclusive, nor a Nintendo-published program. Checked 2026-11-21.",
-      "adjacentCheck": "The game awards and game awards 2026 rows (1,350% and 1,000%, interest 1/0) trace to The Game Awards 2026 nominations announced November 17, 2026. Nintendo leads with 12 nominations, but Fortune''s Weave is not among the reported nominees; 007 First Light and Ocarina of Time are. This site''s game is not a participant, so no crossover page is warranted.",
-      "valueGate": "Both Breakout rows carry search interest 0, and the Game Awards rows carry interest 1/0. All are far below the roughly 20 incremental clicks per month gate used for a new URL.",
-      "integrityGate": "A page about another publisher''s game, or about an awards show our game did not enter, would break this site''s single-game scope and carry no verifiable first-party data.",
-      "absorbedInto": [],
-      "monitored": [
-        "control resonant",
-        "007 first light",
-        "game awards 2026"
+      "entityCheck": "Three of the six breakout-equivalent rows are off-entity: 'nintendo switch 2 black friday deals' (200%) and 'best switch 2 games' (90%) are hardware/retail intent, 'fire emblem fortune's weave best buy' (150%) is a retailer destination, and 'splatoon raiders' (130%) is a different Nintendo Switch 2 game released 2026-07-23 per Nintendo's official store. The remaining three are this game's own queries: prequel-or-sequel (140%), physical copy (110%) and playtime (110%). Checked 2026-11-28.",
+      "adjacentCheck": "Black Friday and Best Buy do reference this game as a discounted product, but the intent is a store destination rather than guide content; the site is not a retailer and a deals page would be a thin, time-boxed commercial page. No cross-game event participation was found.",
+      "valueGate": "All six rows carry search interest 0 on the 0-100 relative scale. A dedicated URL for any one of them would need roughly 20 incremental clicks per month to clear the gate, which a zero-interest breakout cannot support. Each query resolves to an existing page after this round's absorption.",
+      "integrityGate": "Playtime numbers exist only as community time-to-beat estimates on IGN's hub, not as Nintendo-published figures. They are written into /review/ with the source and the community label attached; no number is presented as first-party data. No page was built for the other game or for retailer intent.",
+      "absorbedInto": [
+        "src/app/review/page.tsx (playtime / how long)",
+        "src/app/about/page.tsx (prequel or a sequel)",
+        "src/app/expansion-pass/page.tsx (physical copy)"
       ],
-      "revisitIf": "Nintendo announces a Fortune''s Weave nomination or a cross-promotion with either title, or any of these queries reaches interest >= 5 for two consecutive weeks."
+      "monitored": [
+        "splatoon raiders",
+        "nintendo switch 2 black friday deals",
+        "fire emblem fortune's weave voice actors"
+      ],
+      "revisitIf": "A breakout row reaches interest >= 5 for two consecutive weeks, or Nintendo publishes an official playtime/edition statement that would justify a dedicated URL."
     },
     "newPagesThisWeek": [],
     "absorbedThisWeek": [
       {
-        "query": "fire emblem fortune''s weave dante",
-        "target": "src/app/characters/page.tsx"
+        "query": "fire emblem fortune's weave playtime / how long is fire emblem fortune's weave",
+        "target": "src/app/review/page.tsx",
+        "action": "Added a How long section with IGN's community time-to-beat numbers (99h main / 143h story+sides / 205h everything / 149h all styles, checked 2026-11-28), three planning actions, a route-choice tradeoff and the Part II compensation counter-point; also added a direct FAQ answer and removed the old 'captions unreliable so no figures' wording."
       },
       {
-        "query": "fire emblem fortune''s weave dagdan collection / collector''s edition",
-        "target": "src/app/expansion-pass/page.tsx"
+        "query": "is fortune's weave a prequel or sequel",
+        "target": "src/app/about/page.tsx",
+        "action": "H2 now asks 'prequel or a sequel' and a 50-word direct answer precedes the Nintendo Ask the Developer quotes."
+      },
+      {
+        "query": "fire emblem fortune's weave physical copy",
+        "target": "src/app/expansion-pass/page.tsx",
+        "action": "Added the literal 'physical copy' variant to the existing Dagdan Collection paragraph; no separate edition page."
       }
     ],
     "rejectedThisWeek": [
       {
-        "query": "control resonant / 007 first light",
-        "reason": "Unrelated third-party games; interest 0."
+        "query": "splatoon raiders",
+        "reason": "Different Nintendo game (released 2026-07-23); interest 0, no shared entity or crossover."
       },
       {
-        "query": "game awards / game awards 2026",
-        "reason": "Awards-show news; this game is not a nominee; interest 1/0."
+        "query": "nintendo switch 2 black friday deals / fire emblem fortune's weave best buy / amazon",
+        "reason": "Retailer and hardware shopping intent; this is a guide site, not a store. Interest 0."
       },
       {
-        "query": "mina the hollower / phantom blade zero / final fantasy resonance / fire emblem engage",
+        "query": "serenes forest / serenes forest fortune's weave",
+        "reason": "Third-party database site; cited as a source elsewhere, not a topic for this site."
+      },
+      {
+        "query": "fire emblem awakening / fire emblem three houses / zelda ocarina of time / donkey kong bananza",
         "reason": "Different game entities."
       },
       {
-        "query": "fire emblem fortune''s weave ao3",
-        "reason": "Fan-fiction platform, not game content."
+        "query": "mature blush / giants meat / pepper leaves / kothar gar / wandering wood / dante / eshmel / dagdan collection / divine classes",
+        "reason": "Already covered by existing data rows and hubs; phrase presence spot-checked, no new page."
       },
       {
-        "query": "fefw recomp / fire emblem fortune''s weave dump",
-        "reason": "Emulator or ROM-adjacent queries; out of scope and no first-party data."
-      },
-      {
-        "query": "fire emblem fortune''s weave sales / voice actors",
-        "reason": "No attributable Nintendo source; interest 0/1."
+        "query": "fire emblem fortune's weave voice actors",
+        "reason": "No sourced cast data; stays pending under the no-guessing policy."
       }
     ],
     "rulesAdded": [
-      "/dante/gi x1",
-      "/dagdan collection/gi x1",
-      "/collector.s edition/gi x1"
+      "/playtime/gi x2",
+      "/how long/gi x1",
+      "/prequel or a sequel/gi x1",
+      "/physical copy/gi x1"
     ],
     "rulesNotEnforced": []
   },

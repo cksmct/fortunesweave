@@ -143,8 +143,14 @@ export default function AboutPage() {
 
         <section className="space-y-4">
           <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
-            Is Fortune&apos;s Weave a sequel to Three Houses?
+            Is Fortune&apos;s Weave a prequel or a sequel to Three Houses?
           </h2>
+          <p>
+            Fortune&apos;s Weave is neither a numbered sequel nor a prequel. Nintendo puts it in the same
+            world as Three Houses but in a different period and region, and the developers describe it as a
+            standalone campaign you can enjoy without knowing the older game. The prequel-or-sequel question
+            therefore has a simple answer: neither label fits, and the interviews below explain why.
+          </p>
           <p>
             The developers answered this directly in Nintendo&apos;s own{" "}
             <a

@@ -1,0 +1,25 @@
+{
+  "runId": "2026-11-28T12:45:17+08:00",
+  "inboxBatch": [
+    "searched_with_top-searches_queries_US_20261121-1238_20261128-1238.csv",
+    "searched_with_rising-searches_queries_US_20261121-1238_20261128-1238.csv"
+  ],
+  "startedAt": "2026-11-28T12:45:17+08:00",
+  "siteDomain": "fortunesweave.online",
+  "gamePlatform": "console",
+  "skipTrends": false,
+  "forceRerun": false,
+  "phases": {
+    "0": { "status": "done", "finishedAt": "2026-11-28T12:50:00+08:00" },
+    "0x": { "status": "done", "finishedAt": "2026-11-28T12:56:00+08:00" },
+    "1": { "status": "done", "finishedAt": "2026-11-28T13:10:00+08:00", "newPages": 0, "breakoutVerdict": "NO_NEW_PAGE" },
+    "1.5": { "status": "skipped", "reason": "events.autoDetect=false: console game, no Roblox virtual events API" },
+    "2": { "status": "skipped", "reason": "gamePlatform=console, statsTarget empty: no live stats endpoint for a Nintendo Switch 2 title" },
+    "3": { "status": "done", "finishedAt": "2026-11-28T13:25:00+08:00", "newProfiles": 1, "siteChanges": 3 },
+    "3.5": { "status": "done", "finishedAt": "2026-11-28T13:50:00+08:00", "embeddedNew": 1, "captionState": "UNKNOWN" },
+    "4": { "status": "done", "finishedAt": "2026-11-28T14:05:00+08:00", "exit": 0, "errors": 0, "warnings": 0 },
+    "5": { "status": "done", "finishedAt": "2026-11-28T14:10:00+08:00", "commitHash": "ec5414b4a69be6fb8aa5003d0f5f60ee76319761", "commitSkipped": true, "pushSkipped": true, "indexnowSkipped": true },
+    "6": { "status": "done", "finishedAt": "2026-11-28T14:12:00+08:00" },
+    "7": { "status": "done", "finishedAt": "2026-11-28T14:15:00+08:00" }
+  }
+}

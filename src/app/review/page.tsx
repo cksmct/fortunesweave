@@ -35,6 +35,11 @@ const FAQS = [
     answer:
       "These are mostly structure and impression pieces: combat, scope, and how the game sits in the series. They generally avoid late-game plot spoilers, but a few touch on the opening premise, so treat them as safe to watch before you start a route.",
   },
+  {
+    question: "How long is Fire Emblem: Fortune's Weave?",
+    answer:
+      "Playtime figures on IGN's hub are 99 hours for the main story, 143 hours for story plus sides, 205 hours for everything and 149 hours across all styles. Those are community time-to-beat estimates shown by IGN, not Nintendo-published figures. For planning, one lord's route is the shortest complete run; all four routes plus paralogues is the longest.",
+  },
 ];
 
 export const metadata: Metadata = generateSEOMetadata({
@@ -78,6 +83,54 @@ export default function ReviewPage() {
             None of this is a score from fortunesweave.online. The site stays out of grading the game; these
             are the voices that do, kept here so a reader can weigh them against each other and against the
             mechanics documented elsewhere on the site.
+          </p>
+        </section>
+
+        <section className="space-y-4">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
+            How long is Fire Emblem: Fortune&apos;s Weave?
+          </h2>
+          <p>
+            Playtime estimates on IGN&apos;s game hub list 99 hours for the main story, 143 hours for story
+            plus sides, 205 hours for everything and 149 hours across all styles. Those numbers are community time-to-beat
+            estimates displayed by IGN and checked on 2026-11-28; they are not figures measured by this
+            site, and other regional IGN pages round them a little differently.
+          </p>
+          <p>
+            Plan around the campaign structure instead of treating one number as a promise. Part I carries
+            four lord routes, Part II is a short Theodora-focused chapter, and Part III is the finale.
+            Clearing one route does not clear the others, but later routes compensate your experience when
+            you skip Part II, so a second playthrough is much shorter than the first.
+          </p>
+          <ul className="list-disc space-y-2 pl-6 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+            <li>
+              First run: commit to one lord and finish that route before reading the others. The main-story
+              figure is the right budget for this.
+            </li>
+            <li>
+              Second and later routes: skip Part II after the first clear and take the compensation
+              experience, then spend the saved time on paralogues and support conversations.
+            </li>
+            <li>
+              Completionist run: budget the everything figure, because all four routes, timed paralogue
+              windows and the postgame are counted separately by the time-to-beat widget.
+            </li>
+          </ul>
+          <p>
+            The counter-intuitive part is that the longest-looking entry is not four full playthroughs
+            stitched together. Part II is deliberately short and repeat-players are compensated for
+            skipping it, which is why the all-styles estimate sits below the everything estimate.
+          </p>
+          <div className="mx-auto max-w-3xl overflow-hidden rounded-xl">
+            <YouTubeEmbed
+              videoId="DMDYFrVTENE"
+              title="I Played 250 Hours of Fire Emblem Fortune's Weave And These Are My Thoughts"
+            />
+          </div>
+          <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+            Rednu&apos;s long-play retrospective adds the creator&apos;s perspective on that scope; the title and
+            channel were verified through YouTube oEmbed. Caption availability could not be confirmed in this
+            run, so no transcript points are extracted from it and no figures are taken from its audio.
           </p>
         </section>
 
@@ -251,8 +304,8 @@ export default function ReviewPage() {
             GameRant&apos;s roundup centers the debate on scope: the argument that more content is not
             automatically better, set against the contrast between long games that earn their length and those
             that overstay. The piece surveys how critics across gaming outlets received the entry&apos;s sheer
-            size rather than issuing its own single score. Specific playtime figures are left out here because
-            auto-captions are unreliable on numbers.
+            size rather than issuing its own single score. It does not publish a single hours figure; the
+            cited time-to-beat numbers on this page come from IGN&apos;s hub, not from the video&apos;s captions.
           </p>
         </section>
 

@@ -495,7 +495,7 @@ export default function ExpansionPassPage() {
             Dagdan Collection and the Expansion Pass
           </h2>
           <p>
-            Searches for the Dagdan Collection, the collector's edition and the Dagdan Collection unboxing all point to the same physical special edition, not to a second DLC tier. Nintendo's official store page lists its contents as a steelbook case, character art cards, a map of Dagda and an artbook; the base game released September 17, 2026.
+            Searches for the Dagdan Collection, the collector's edition, a physical copy and the Dagdan Collection unboxing all point to the same physical special edition, not to a second DLC tier. Nintendo's official store page lists its contents as a steelbook case, character art cards, a map of Dagda and an artbook; the base game released September 17, 2026.
           </p>
           <p>
             That edition is separate from the Expansion Pass described on this page. The official store page lists the Expansion Pass as its own paid DLC bundle, so owning the Dagdan Collection does not unlock Wave 1, Wave 2 or Wave 3. Check the eShop listing before you buy if your goal is the new units and story rather than the physical extras.

@@ -107,4 +107,31 @@
 
 **未改但记录**：`/boons` 的六祝福卡片与其下方总表重复显示 tier 数值（判断为便捷冗余，保留）；`/tools/bird-time` 默认只显示 60/475 条提示，但页面已提示"输入几个词即可缩小"，属设计取舍；首页与 `/gameplay` 各有一句关于 62 章的相同表述（摘要页与详情页的正常复用）。
 
+---
+
+## 2026-11-28 — 趋势窗口 2026-11-21..2026-11-28（US）
+
+**基线**：HEAD `ec5414b`，45 个静态路由，趋势词表 158 条。本批 Rising CSV 的 `increase percent` 列全部是数字百分比、无字面 `Breakout` 标记；把 ≥100% 的 6 条作为 breakout 等价逐条判定，结论 **0 新建页**（全部 interest 0，低于 20 增量点击/月门槛或属他实体）。
+
+### 修改（吸收式，不新建 URL）
+
+| 文件 | 区块 | 改动 | 动因 |
+|---|---|---|---|
+| `src/app/review/page.tsx` | 新增「How long is Fire Emblem: Fortune's Weave?」章节 | IGN hub 的社区通关时长（99h 主线 / 143h 含支线 / 205h 全收集 / 149h all styles，2026-11-28 核对），加 3 条规划动作、路线取舍判断、Part II 跳过的补偿经验这一反直觉点 | `playtime` +110%、`how long is…` +20%：此前页面只有一句"字幕数字不可靠所以不写"，属消极薄内容 |
+| `src/app/review/page.tsx` | GameRant 视频段 | 删除"具体时长因字幕不可靠而不写"的免责句，改为指向 IGN 数据的来源说明 | 内容质量总纲：不以不确定为由删除答案 |
+| `src/app/review/page.tsx` | FAQ 新增 1 条 | "How long is…" 直接给出 4 个数字并标注为 IGN 社区估计 | 承接 breakout 查询，FAQ 答案必须是答案 |
+| `src/app/about/page.tsx` | H2 + 新增首段直答 | H2 从 "a sequel to Three Houses" 改为 "a prequel or a sequel to Three Houses?"，前置 50 词直答，原 Nintendo Ask the Developer 引述保留 | `is fortune's weave a prequel or sequel` +140% |
+| `src/app/expansion-pass/page.tsx` | Dagdan Collection 段 | 补 "physical copy" 变体写法 | `physical copy` +110%；不新建版本页 |
+| `scripts/trend-keywords.json` | version + keywords + lastRun | version→2026-11-28；新增 4 条带 `g` 标志的门禁词（playtime min 2 / how long min 1 / prequel or a sequel min 1 / physical copy min 1）；lastRun 记录六条 breakout 的实体·价值·诚信判定 | 把本轮判定固化为构建期门禁；`min` 按现有命中数+新增覆盖设定 |
+
+### 竞品知识库
+
+| 文件 | 改动 | 依据 |
+|---|---|---|
+| `competitor-profiles/fortunesweave-wiki-wiki.md` | 新建深档：34 页结构、无署名、FAQ 空白、无 datamine/manga/playtime 覆盖 | 2026-11-28 web_fetch 深读首页 |
+| `competitor-profiles/raw/fortunesweave-wiki-wiki/2026-11-28/scrapes/home.md` | 原始抓取摘要 | 同上 |
+| `competitor-profiles/_summary.md` | Round 5 更新 | 本轮发现与覆盖结论 |
+
+**未建页的六条 breakout**：`nintendo switch 2 black friday deals` 200%（平台/零售，拒绝）、`best buy` 150%（零售商导航，拒绝）、`is fortune's weave a prequel or sequel` 140%（吸收 /about/）、`splatoon raiders` 130%（另一款 Nintendo 游戏，2026-07-23 发售，拒绝）、`physical copy` 110%（吸收 /expansion-pass/）、`playtime` 110%（吸收 /review/）。
+
 

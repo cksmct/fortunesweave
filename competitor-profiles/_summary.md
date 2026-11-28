@@ -95,3 +95,23 @@ Fetch digests are stored under competitor-profiles/raw/<slug>/2026-09-28/scrapes
 4. `fire-emblem-fortunes-weave.wiki` is the clearest template-farm seen on this topic so far: it contradicts itself on hero count (20+ / four / 5), chapter count (14 / 22 / "4") and tiering (Theodora A vs S) inside one homepage, and carries gacha vocabulary ("free gems", "summon recruiting", "traits reroll") that this game does not have.
 
 **Gap list carried forward**: per-character recruitment pages (Raider King still owns that long tail); quest guides for Gisco's Treasure, Lost Temple Cat and Missing Master; Key of the Diadem locations; a chapter table that beats the competing 14/22/4 counts.
+
+---
+
+## Round 5 update - 2026-11-28
+
+**KB size**: 15 active profiles + 1 watch-only → 16 active profiles + 1 watch-only. Added `fortunesweave-wiki-wiki.md` (deep profile from a homepage fetch). Game8 re-fetch hit a JavaScript checkpoint, so no new assertion was made about its current coverage; retained as-is.
+
+**Trigger**: weekly Google Trends (US, 2026-11-21..2026-11-28, user-supplied CSV). This export writes numeric increase percentages instead of the literal string `Breakout`; the six rows at ≥100% were treated as breakout-equivalent and judged individually. All six carry search interest 0, so zero new URLs were built.
+
+**Canonical domain guard**: our site is `fortunesweave.online`. Every profile host was checked again; none equals our domain. The look-alike `www.fortunesweave-wiki.wiki` is a competitor and was never cited as a source.
+
+**New competitor snapshot**: `www.fortunesweave-wiki.wiki` lists 34 pages in eight sections, all visible article dates 2026-09-27, no bylines, no row-level sources, a homepage FAQ with empty answers, and its 34 Popular Pages titles printed twice. It has dedicated prequel and sequel articles (speculation-shaped) and a Growth Rates strategy article, but no playtime, datamine or manga coverage. It confirms that the guide layer still does not answer the playtime query.
+
+**Coverage findings this round**:
+1. Playtime is a genuine gap at every guide-layer competitor. IGN's hub carries a community time-to-beat widget (99h main / 143h story+sides / 205h everything / 149h all styles, checked 2026-11-28). We added that answer to `/review/` with the source labelled as a community estimate rather than a Nintendo figure — three planning actions, a route tradeoff and the Part II compensation point, plus a direct FAQ answer.
+2. The +140% `is fortune's weave a prequel or sequel` query is answered on our `/about/` with Nintendo Ask the Developer Vol. 23 quotes; the new competitor only has speculation-titled articles. We added a direct opening answer and the exact query wording to the H2.
+3. Physical copy / Best Buy / Black Friday are retailer intents with interest 0. The literal `physical copy` wording was absorbed into the existing Dagdan Collection section on `/expansion-pass/`; no deals page was created.
+4. `splatoon raiders` (+130%) is a separate Nintendo Switch 2 game released 2026-07-23 per Nintendo's store. Rejected, not profiled, not linked.
+
+**Net new standalone pages this week: 0.** The breakout budget went into answering three existing-page queries instead of adding three thin URLs.

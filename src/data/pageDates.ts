@@ -7,8 +7,8 @@
  */
 
 export const PAGE_DATES: Record<string, string> = {
-  '/': '2026-11-21',
-  '/about': '2026-10-30',
+  '/': '2026-11-28',
+  '/about': '2026-11-28',
   '/activities': '2026-10-30',
   '/battalions': '2026-10-30',
   '/boons': '2026-10-30',
@@ -20,7 +20,7 @@ export const PAGE_DATES: Record<string, string> = {
   '/deeds': '2026-10-30',
   '/deities': '2026-10-30',
   '/equipment': '2026-10-16',
-  '/expansion-pass': '2026-11-21',
+  '/expansion-pass': '2026-11-28',
   '/factions': '2026-10-30',
   '/farming': '2026-10-16',
   '/gameplay': '2026-11-05',
@@ -35,7 +35,7 @@ export const PAGE_DATES: Record<string, string> = {
   '/paralogues': '2026-10-30',
   '/postgame': '2026-10-30',
   '/privacy': '2026-10-05',
-  '/review': '2026-11-05',
+  '/review': '2026-11-28',
   '/sidequests': '2026-10-30',
   '/sidequests/[slug]': '2026-09-30',
   '/supports': '2026-10-30',
